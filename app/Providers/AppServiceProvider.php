@@ -18,6 +18,7 @@ use App\Models\Role;
 use App\Models\SeekerProfile;
 use App\Models\User;
 use App\Models\VerificationRecord;
+use App\Services\PhoneNumber;
 use App\Services\Sms\DevOutboxSmsSender;
 use App\Services\Sms\Fast2SmsSender;
 use App\Services\Sms\NullSmsSender;
@@ -109,10 +110,19 @@ class AppServiceProvider extends ServiceProvider
         RateLimiter::for('otp-verify', fn (Request $request) => [
             Limit::perMinute(10)->by('otp-verify-ip:'.$request->ip()),
         ]);
-        RateLimiter::for('login', fn (Request $request) => [
-            Limit::perMinute(5)->by('login:'.sha1(mb_strtolower((string) $request->input('email')).'|'.$request->ip())),
-            Limit::perMinute(20)->by('login-ip:'.$request->ip()),
-        ]);
+        RateLimiter::for('login', function (Request $request) {
+            // The identifier may be an email or a mobile number (normalised so
+            // "98390 12345" and "+919839012345" share one bucket).
+            $raw = trim((string) ($request->input('login') ?? $request->input('email')));
+            $id = str_contains($raw, '@') ? mb_strtolower($raw) : (PhoneNumber::normalize($raw) ?? $raw);
+
+            return [
+                Limit::perMinute(5)->by('login:'.sha1($id.'|'.$request->ip())),
+                Limit::perMinute(20)->by('login-ip:'.$request->ip()),
+                // Per account across all IPs, to slow distributed password guessing.
+                Limit::perHour(30)->by('login-id:'.sha1($id === '' ? 'ip:'.$request->ip() : $id)),
+            ];
+        });
         RateLimiter::for('admin-login', fn (Request $request) => [
             Limit::perMinute(5)->by('admin-login:'.sha1(mb_strtolower((string) $request->input('email')).'|'.$request->ip())),
             Limit::perHour(30)->by('admin-login-ip:'.$request->ip()),

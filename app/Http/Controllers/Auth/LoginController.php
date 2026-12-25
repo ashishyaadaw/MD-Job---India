@@ -13,11 +13,23 @@ class LoginController extends Controller
 {
     public function show(Request $request, AuthMethods $methods): View
     {
+        $phone = $methods->phoneOtp();
+        $password = $methods->passwordLogin();
+        $tabs = array_keys(array_filter(['quick' => $phone, 'otp' => $phone, 'password' => $password]));
+        // Quick start (name + mobile) is the first option; ?method= picks another.
+        $requested = match ($request->query('method')) {
+            'email', 'password' => 'password',
+            'otp', 'phone' => 'otp',
+            default => 'quick',
+        };
+
         return view('auth.login', [
-            'phoneEnabled' => $methods->phoneOtp(),
+            'phoneEnabled' => $phone,
             'emailEnabled' => $methods->emailPassword(),
+            'passwordEnabled' => $password,
+            'tabs' => $tabs,
+            'tab' => in_array($requested, $tabs, true) ? $requested : ($tabs[0] ?? null),
             'reason' => $request->session()->get('auth_reason'),
-            'tab' => $request->query('method') === 'email' ? 'email' : 'phone',
         ]);
     }
 

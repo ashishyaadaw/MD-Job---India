@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\User;
 use App\Services\Audit;
 use App\Services\AuthMethods;
+use App\Services\PhoneNumber;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -22,15 +23,28 @@ class EmailAuthController extends Controller
 
     public function login(Request $request): RedirectResponse
     {
-        abort_unless($this->methods->emailPassword(), 404);
+        abort_unless($this->methods->passwordLogin(), 404);
 
+        // "login" accepts a mobile number or an email; "email" is the older field name.
+        $field = $request->has('login') ? 'login' : 'email';
         $data = $request->validate([
-            'email' => ['required', 'string', 'email', 'max:191'],
+            $field => ['required', 'string', 'max:191'],
             'password' => ['required', 'string', 'max:200'],
-        ]);
-        $email = mb_strtolower(trim($data['email']));
+        ], [], ['login' => __('auth.phone_or_email'), 'email' => __('auth.email')]);
+        $identifier = trim((string) $data[$field]);
 
-        $user = User::where('email', $email)->first();
+        $user = null;
+        if (str_contains($identifier, '@')) {
+            if (! $this->methods->emailPassword() || filter_var($identifier, FILTER_VALIDATE_EMAIL) === false) {
+                throw ValidationException::withMessages([$field => __('auth.failed')]);
+            }
+            $user = User::where('email', mb_strtolower($identifier))->first();
+        } elseif ($phone = PhoneNumber::normalize($identifier)) {
+            $user = User::where('phone', $phone)->first();
+        } else {
+            throw ValidationException::withMessages([$field => __('auth.phone_or_email_invalid')]);
+        }
+
         // Constant-ish work whether or not the account exists, and one generic error.
         if ($user && $user->password) {
             $valid = Hash::check($data['password'], $user->password);
@@ -40,10 +54,10 @@ class EmailAuthController extends Controller
         }
 
         if (! $valid || $user->isStaff()) {
-            throw ValidationException::withMessages(['email' => __('auth.failed')]);
+            throw ValidationException::withMessages([$field => __('auth.failed')]);
         }
         if (! $user->isActive()) {
-            throw ValidationException::withMessages(['email' => __('auth.suspended')]);
+            throw ValidationException::withMessages([$field => __('auth.suspended')]);
         }
 
         return $this->completeLogin($request, $user, $request->boolean('remember'));

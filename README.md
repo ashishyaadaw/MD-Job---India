@@ -44,6 +44,12 @@ On XAMPP the bundled MariaDB often listens on **3307**, so set `DB_PORT=3307`.
 
 ### Signing in locally
 
+The login page has three options:
+
+1. **New? Quick start** (the default): name and mobile number, then an SMS code. A new number becomes a job-seeker account right away, with no onboarding step. An existing number just signs in; quick start never changes its name or role.
+2. **OTP sign-in**: mobile number and code. A new number is sent to onboarding to choose seeker or employer.
+3. **Password**: mobile number *or* email, plus a password. Phone users set a password under Account settings → “Set a password” once they have signed in by OTP. Failures show one generic message. Attempts are rate-limited per account (any spelling of the number counts as the same account) and per IP.
+
 - **Phone OTP.** Set `SMS_DRIVER=dev_outbox`. Codes go to `storage/app/private/dev-sms/outbox.log`; read them with `php artisan sms:outbox`. This driver refuses to work outside `local` and `testing`. There is **no universal or test code**.
 - **Email + password.** With `MAIL_MAILER=log`, the verification and reset links are written to `storage/logs/laravel.log`. Outside local and testing, email sign-in turns itself off unless a real mailer is configured.
 - **Admin.** Go to `/admin/login` and use the account made by `mdjob:create-admin`. There is no default administrator. The command prompts for a password (hidden) or prints a generated one once with `--generate`. A new password is required at first sign-in.
@@ -149,5 +155,6 @@ The suite covers OTP and email auth, role boundaries, server-side search, duplic
 - **CV parsing and third-party AI.** Not implemented on purpose. CVs are stored and shared only with consent; matching uses the skills the seeker enters. Adding a parser needs a configured provider, an explicit consent flow and a retention policy.
 - **SMS provider.** Twilio is the only real driver included. Other Indian gateways can implement `App\Services\Sms\SmsSender`.
 - **Official data feeds.** Agencies, verifier records and government notices are entered by staff. There is no live integration with eMigrate or government portals.
-#   M D - J o b - - - I n d i a  
+#   M D - J o b - - - I n d i a 
+ 
  

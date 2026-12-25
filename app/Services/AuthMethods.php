@@ -24,6 +24,16 @@ class AuthMethods
         return (bool) config('mdjob.auth.email_password') && $this->mailConfigured();
     }
 
+    /**
+     * Password sign-in with a mobile number or an email. Phone accounts get a
+     * password only after proving the number by OTP (then setting one in
+     * account settings), so this needs either method to be available.
+     */
+    public function passwordLogin(): bool
+    {
+        return $this->emailPassword() || $this->phoneOtp();
+    }
+
     public function passwordReset(): bool
     {
         return $this->emailPassword();

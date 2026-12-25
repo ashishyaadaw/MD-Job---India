@@ -11,7 +11,9 @@ use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
+use Illuminate\Validation\Rules\Password;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpFoundation\StreamedResponse;
 
@@ -89,6 +91,31 @@ class ProfileController extends Controller
         }
 
         return redirect()->route('profile.edit')->with('status', __('portal.profileSaved'));
+    }
+
+    /**
+     * Set or change the account password. Lets phone (OTP) users sign in later
+     * with mobile number + password. Changing an existing password needs the
+     * current one; other devices' "remember me" cookies are invalidated.
+     */
+    public function updatePassword(Request $request): RedirectResponse
+    {
+        $user = $request->user();
+        abort_if($user->isStaff(), 403);
+
+        $hadPassword = $user->password !== null;
+        $request->validateWithBag('password', [
+            'current_password' => $hadPassword ? ['required', 'string', 'current_password:web'] : ['nullable'],
+            'password' => ['required', 'confirmed', Password::defaults()],
+        ], [], ['current_password' => __('auth.current_password'), 'password' => __('auth.new_password')]);
+
+        $user->forceFill([
+            'password' => $request->input('password'),
+            'remember_token' => Str::random(60),
+        ])->save();
+        Audit::log($hadPassword ? 'account.password_changed' : 'account.password_set', $user, [], $user->id);
+
+        return redirect()->route('profile.edit')->with('status', $hadPassword ? __('auth.password_changed') : __('auth.password_set'));
     }
 
     public function storeCv(Request $request, CvStorage $cvs): RedirectResponse

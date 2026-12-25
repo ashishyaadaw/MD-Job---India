@@ -30,6 +30,34 @@
                 <x-button type="submit">{{ __('portal.save') }}</x-button>
             </form>
 
+            {{-- Password: lets phone/OTP users also sign in with mobile number + password. --}}
+            <form method="POST" action="{{ route('profile.password') }}" id="password" class="space-y-3 rounded-3xl border surface p-4">
+                @csrf @method('PUT')
+                <h2 class="text-[15px] font-bold">{{ $user->password ? __('auth.change_password') : __('auth.set_password') }}</h2>
+                <p class="muted text-[12.5px]">
+                    {{ $user->password ? __('auth.change_password_intro') : __('auth.set_password_intro', ['phone' => $user->maskedPhone() ?: $user->email]) }}
+                </p>
+                @if ($user->password)
+                    <div>
+                        <label for="current_password" class="mb-1 block text-[12.5px] font-semibold">{{ __('auth.current_password') }}</label>
+                        <input id="current_password" name="current_password" type="password" autocomplete="current-password" required class="input">
+                        @error('current_password', 'password')<p class="mt-1 text-[12.5px] font-semibold text-red-600" role="alert">{{ $message }}</p>@enderror
+                    </div>
+                @endif
+                <div class="grid gap-3 sm:grid-cols-2">
+                    <div>
+                        <label for="new_password" class="mb-1 block text-[12.5px] font-semibold">{{ __('auth.new_password') }}</label>
+                        <input id="new_password" name="password" type="password" autocomplete="new-password" required minlength="10" class="input">
+                    </div>
+                    <div>
+                        <label for="password_confirmation" class="mb-1 block text-[12.5px] font-semibold">{{ __('auth.confirm_password') }}</label>
+                        <input id="password_confirmation" name="password_confirmation" type="password" autocomplete="new-password" required class="input">
+                    </div>
+                </div>
+                @error('password', 'password')<p class="text-[12.5px] font-semibold text-red-600" role="alert">{{ $message }}</p>@enderror
+                <x-button type="submit" variant="outline"><x-icon name="lock" :size="16" /> {{ $user->password ? __('auth.change_password') : __('auth.set_password') }}</x-button>
+            </form>
+
             @if ($user->isSeeker())
                 <section id="cv" class="space-y-3 rounded-3xl border surface p-4">
                     <h2 class="text-[15px] font-bold">{{ __('ui.cvManage') }}</h2>

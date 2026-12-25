@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Auth;
 
 use App\Http\Controllers\Controller;
+use App\Models\SeekerProfile;
 use App\Models\User;
 use App\Services\Audit;
 use App\Services\AuthMethods;
@@ -17,6 +18,10 @@ use Illuminate\Validation\ValidationException;
 /**
  * Phone sign-in / sign-up with a one-time code. The same flow serves new and
  * existing numbers, so the response never reveals whether an account exists.
+ *
+ * "Quick start" sends a name along with the number: after the code is
+ * verified, a new number becomes a job-seeker account straight away (no
+ * onboarding step). An existing number simply signs in; the name is ignored.
  */
 class PhoneOtpController extends Controller
 {
@@ -32,7 +37,11 @@ class PhoneOtpController extends Controller
             ])]);
         }
 
-        $request->validate(['phone' => ['required', 'string', 'max:20']]);
+        $quick = $request->input('mode') === 'quick';
+        $request->validate([
+            'phone' => ['required', 'string', 'max:20'],
+            'name' => [$quick ? 'required' : 'nullable', 'string', 'min:2', 'max:120', 'not_regex:/[<>]/'],
+        ], [], ['name' => __('ui.yourName')]);
         $phone = PhoneNumber::normalize($request->input('phone'));
         if (! $phone) {
             throw ValidationException::withMessages(['phone' => __('auth.phone_invalid')]);
@@ -53,6 +62,12 @@ class PhoneOtpController extends Controller
         }
 
         $request->session()->put('otp_phone', $phone);
+        if ($quick) {
+            $request->session()->put('otp_signup_name', trim((string) $request->input('name')));
+        } elseif ($request->session()->get('otp_phone_prev') !== $phone) {
+            $request->session()->forget('otp_signup_name');
+        }
+        $request->session()->put('otp_phone_prev', $phone);
 
         return redirect()->route('login.otp.verify')->with('status', __('auth.code_sent'));
     }
@@ -67,6 +82,7 @@ class PhoneOtpController extends Controller
         return view('auth.otp', [
             'maskedPhone' => substr($phone, 0, 3).str_repeat('•', max(0, strlen($phone) - 7)).substr($phone, -4),
             'cooldown' => $this->otp->cooldownRemaining($phone),
+            'signupName' => $request->session()->get('otp_signup_name'),
         ]);
     }
 
@@ -82,7 +98,8 @@ class PhoneOtpController extends Controller
         if (! $result['ok']) {
             throw ValidationException::withMessages(['code' => __('auth.otp_'.$result['error'])]);
         }
-        $request->session()->forget('otp_phone');
+        $signupName = $request->session()->pull('otp_signup_name');
+        $request->session()->forget(['otp_phone', 'otp_phone_prev']);
 
         $user = User::where('phone', $phone)->first();
 
@@ -93,6 +110,7 @@ class PhoneOtpController extends Controller
             return redirect()->route('login')->withErrors(['phone' => __('auth.suspended')]);
         }
 
+        $created = false;
         if (! $user) {
             $user = DB::transaction(function () use ($phone) {
                 $user = new User(['name' => '', 'locale' => app()->getLocale()]);
@@ -101,8 +119,25 @@ class PhoneOtpController extends Controller
 
                 return $user;
             });
+            $created = true;
         } elseif (! $user->phone_verified_at) {
             $user->forceFill(['phone_verified_at' => now()])->save();
+        }
+
+        // Quick start: a number without a role yet becomes a job seeker. Never
+        // changes an existing seeker/employer account.
+        if ($signupName && $user->account_type === null) {
+            DB::transaction(function () use ($user, $signupName) {
+                $user->forceFill(['name' => $signupName, 'account_type' => User::SEEKER])->save();
+                $profile = new SeekerProfile;
+                $profile->user_id = $user->id;
+                $profile->save();
+                Audit::log('account.onboarded', $user, ['account_type' => User::SEEKER, 'via' => 'quick_start'], $user->id);
+            });
+
+            $response = $this->completeLogin($request, $user->fresh(), remember: true);
+
+            return $created ? $response->with('status', __('auth.quick_welcome', ['name' => $signupName])) : $response;
         }
 
         return $this->completeLogin($request, $user, remember: true);
