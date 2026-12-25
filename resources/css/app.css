@@ -1,0 +1,153 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+/* Gradient tone classes are referenced from PHP (only keys are stored in the DB). */
+@source '../../app/Support/Tone.php';
+@source '../../app/View/**/*.php';
+@source '../../app/Http/Controllers/Admin/*.php';
+
+/* The theme is a user choice stored in localStorage, not an OS preference,
+   so `dark:` follows the class we put on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-brand-50: #fef2f2;
+    --color-brand-100: #fde2e2;
+    --color-brand-200: #fac9c9;
+    --color-brand-300: #f5a3a3;
+    --color-brand-400: #ec7070;
+    --color-brand-500: #e0342f;
+    --color-brand-600: #c81e24;
+    --color-brand-700: #a3181f;
+    --color-brand-800: #85161c;
+    --color-brand-900: #6e151a;
+
+    --color-saffron-50: #fff5ed;
+    --color-saffron-100: #ffe8d4;
+    --color-saffron-200: #ffcda8;
+    --color-saffron-300: #ffa970;
+    --color-saffron-400: #fd7b37;
+    --color-saffron-500: #f65a11;
+    --color-saffron-600: #e4400b;
+    --color-saffron-700: #bd2d0c;
+    --color-saffron-800: #962612;
+
+    --font-sans: ui-sans-serif, system-ui, 'Segoe UI', 'Noto Sans Devanagari', Roboto, Helvetica, Arial, sans-serif;
+
+    --animate-fade-up: fadeUp 0.28s ease-out both;
+    --animate-sheet-in: sheetIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+    --animate-pop: pop 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: none; }
+}
+
+@keyframes sheetIn {
+    from { transform: translateY(100%); }
+    to { transform: none; }
+}
+
+@keyframes pop {
+    from { opacity: 0; transform: scale(0.94); }
+    to { opacity: 1; transform: none; }
+}
+
+:root {
+    --bg: #f4f6f5;
+    --bg-elevated: #ffffff;
+    --line: #e2e8e6;
+    --line-soft: #eef2f1;
+    --text: #0f1d1a;
+    --text-muted: #5d6b68;
+    --shell: #e7ebe9;
+}
+
+html.dark {
+    --bg: #0a1412;
+    --bg-elevated: #121f1c;
+    --line: #22332e;
+    --line-soft: #1a2a26;
+    --text: #e9f1ee;
+    --text-muted: #92a5a0;
+    --shell: #060d0c;
+    color-scheme: dark;
+}
+
+@layer base {
+    * { border-color: var(--line); }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+        background: var(--shell);
+        color: var(--text);
+        font-family: var(--font-sans);
+        overscroll-behavior-y: none;
+    }
+
+    button, [role='button'], summary { cursor: pointer; }
+
+    :focus-visible {
+        outline: 2px solid var(--color-brand-500);
+        outline-offset: 2px;
+    }
+
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-thumb { background: var(--line); border-radius: 99px; }
+
+    [x-cloak] { display: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@utility surface { background: var(--bg-elevated); }
+@utility page-bg { background: var(--bg); }
+@utility muted { color: var(--text-muted); }
+
+@utility hide-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    &::-webkit-scrollbar { display: none; }
+}
+
+/* Form control used across public and admin forms. */
+@utility input {
+    width: 100%;
+    border-radius: 0.75rem;
+    border-width: 1px;
+    background: transparent;
+    padding: 0.625rem 0.875rem;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    &::placeholder { color: var(--text-muted); }
+    &:focus { border-color: var(--color-brand-500); box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-brand-500) 20%, transparent); }
+}
+
+/* Rich text content rendered from the composer (server-sanitised). */
+.rte-content { line-height: 1.6; word-break: break-word; }
+.rte-content b, .rte-content strong { font-weight: 700; }
+.rte-content i, .rte-content em { font-style: italic; }
+.rte-content u { text-decoration: underline; }
+.rte-content ul { list-style: disc; padding-left: 1.25rem; margin: 0.4rem 0; }
+.rte-content ol { list-style: decimal; padding-left: 1.35rem; margin: 0.4rem 0; }
+.rte-content li { margin: 0.15rem 0; }
+.rte-content h3 { font-weight: 700; font-size: 1.02rem; margin: 0.5rem 0 0.25rem; }
+
+.rte-editor:empty::before {
+    content: attr(data-placeholder);
+    color: var(--text-muted);
+    pointer-events: none;
+}

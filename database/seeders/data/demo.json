@@ -1,0 +1,3445 @@
+{
+ "JOBS": [
+  {
+   "id": "J-1001",
+   "title": {
+    "en": "PGT Mathematics Teacher",
+    "hi": "पीजीटी गणित शिक्षक"
+   },
+   "employer": {
+    "en": "Saraswati Vidya Mandir",
+    "hi": "सरस्वती विद्या मंदिर"
+   },
+   "employerId": "E-201",
+   "category": "teacher",
+   "scopes": [
+    "local",
+    "national",
+    "center"
+   ],
+   "city": {
+    "en": "Lucknow",
+    "hi": "लखनऊ"
+   },
+   "state": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 3.2,
+   "centerId": "C-LKO-01",
+   "salary": {
+    "en": "₹38,000 – ₹52,000 / month",
+    "hi": "₹38,000 – ₹52,000 / माह"
+   },
+   "employmentType": "full_time",
+   "vacancies": 4,
+   "postedDaysAgo": 1,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Teach Mathematics to classes XI and XII under the CBSE curriculum. Prepare students for board examinations and competitive entrance tests, maintain records and take part in parent-teacher meetings.",
+    "hi": "सीबीएसई पाठ्यक्रम के अंतर्गत कक्षा XI और XII को गणित पढ़ाना। छात्रों को बोर्ड परीक्षा और प्रतियोगी परीक्षाओं के लिए तैयार करना, अभिलेख रखना और अभिभावक-शिक्षक बैठकों में भाग लेना।"
+   },
+   "skills": [
+    {
+     "en": "CBSE curriculum",
+     "hi": "सीबीएसई पाठ्यक्रम"
+    },
+    {
+     "en": "Classroom management",
+     "hi": "कक्षा प्रबंधन"
+    },
+    {
+     "en": "Mathematics",
+     "hi": "गणित"
+    }
+   ],
+   "qualification": {
+    "en": "M.Sc. Mathematics + B.Ed.",
+    "hi": "एम.एससी. गणित + बी.एड."
+   },
+   "experience": {
+    "en": "2+ years",
+    "hi": "2+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "+91 98390 44120"
+  },
+  {
+   "id": "J-1002",
+   "title": {
+    "en": "Live-in House Help",
+    "hi": "रहने वाली घरेलू सहायिका"
+   },
+   "employer": {
+    "en": "Sharma Household",
+    "hi": "शर्मा परिवार"
+   },
+   "employerId": "E-202",
+   "category": "maid",
+   "scopes": [
+    "local"
+   ],
+   "city": {
+    "en": "Gurugram",
+    "hi": "गुरुग्राम"
+   },
+   "state": {
+    "en": "Haryana",
+    "hi": "हरियाणा"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 1.4,
+   "salary": {
+    "en": "₹16,000 / month + stay",
+    "hi": "₹16,000 / माह + रहना"
+   },
+   "employmentType": "full_time",
+   "vacancies": 1,
+   "postedDaysAgo": 2,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Cooking for a family of four, cleaning a 3BHK apartment and light laundry. Sunday off, separate room provided. Police verification will be completed before joining.",
+    "hi": "चार लोगों के परिवार के लिए खाना बनाना, 3BHK फ्लैट की सफ़ाई और हल्की धुलाई। रविवार अवकाश, अलग कमरा। जॉइनिंग से पहले पुलिस सत्यापन किया जाएगा।"
+   },
+   "skills": [
+    {
+     "en": "North Indian cooking",
+     "hi": "उत्तर भारतीय खाना"
+    },
+    {
+     "en": "Housekeeping",
+     "hi": "घर की देखभाल"
+    }
+   ],
+   "qualification": {
+    "en": "No formal qualification",
+    "hi": "कोई औपचारिक योग्यता नहीं"
+   },
+   "experience": {
+    "en": "1+ year",
+    "hi": "1+ वर्ष"
+   },
+   "applyMode": "walkin",
+   "contact": "+91 99715 20388"
+  },
+  {
+   "id": "J-1003",
+   "title": {
+    "en": "Junior Resident – General Medicine",
+    "hi": "जूनियर रेजिडेंट – जनरल मेडिसिन"
+   },
+   "employer": {
+    "en": "Apex City Hospital",
+    "hi": "एपेक्स सिटी हॉस्पिटल"
+   },
+   "employerId": "E-203",
+   "category": "doctor",
+   "scopes": [
+    "local",
+    "national"
+   ],
+   "city": {
+    "en": "Pune",
+    "hi": "पुणे"
+   },
+   "state": {
+    "en": "Maharashtra",
+    "hi": "महाराष्ट्र"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 8.6,
+   "salary": {
+    "en": "₹85,000 / month",
+    "hi": "₹85,000 / माह"
+   },
+   "employmentType": "contract",
+   "vacancies": 6,
+   "postedDaysAgo": 3,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "One year junior residency in the department of General Medicine. Rotational duty in OPD, wards and casualty. MCI/NMC registration is mandatory at the time of joining.",
+    "hi": "जनरल मेडिसिन विभाग में एक वर्षीय जूनियर रेजिडेंसी। ओपीडी, वार्ड और कैजुअल्टी में रोटेशनल ड्यूटी। जॉइनिंग के समय एमसीआई/एनएमसी पंजीकरण अनिवार्य है।"
+   },
+   "skills": [
+    {
+     "en": "Patient care",
+     "hi": "रोगी देखभाल"
+    },
+    {
+     "en": "Emergency handling",
+     "hi": "आपात प्रबंधन"
+    },
+    {
+     "en": "Case documentation",
+     "hi": "केस दस्तावेज़ीकरण"
+    }
+   ],
+   "qualification": {
+    "en": "MBBS with NMC registration",
+    "hi": "एमबीबीएस, एनएमसी पंजीकरण सहित"
+   },
+   "experience": {
+    "en": "Freshers welcome",
+    "hi": "नए उम्मीदवार भी"
+   },
+   "applyMode": "online",
+   "contact": "careers@apexcity.in"
+  },
+  {
+   "id": "J-1004",
+   "title": {
+    "en": "Staff Nurse – ICU",
+    "hi": "स्टाफ नर्स – आईसीयू"
+   },
+   "employer": {
+    "en": "Sanjeevani Multispeciality",
+    "hi": "संजीवनी मल्टीस्पेशलिटी"
+   },
+   "employerId": "E-204",
+   "category": "nurse",
+   "scopes": [
+    "local",
+    "national",
+    "center"
+   ],
+   "city": {
+    "en": "Jaipur",
+    "hi": "जयपुर"
+   },
+   "state": {
+    "en": "Rajasthan",
+    "hi": "राजस्थान"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 5.1,
+   "centerId": "C-JAI-02",
+   "salary": {
+    "en": "₹28,000 – ₹34,000 / month",
+    "hi": "₹28,000 – ₹34,000 / माह"
+   },
+   "employmentType": "full_time",
+   "vacancies": 12,
+   "postedDaysAgo": 1,
+   "verified": true,
+   "licenceSupported": true,
+   "description": {
+    "en": "Critical care nursing across a 20-bed ICU. Ventilator handling, medication administration and shift handover documentation. Accommodation available for outstation candidates.",
+    "hi": "20 बिस्तरों वाले आईसीयू में क्रिटिकल केयर नर्सिंग। वेंटिलेटर संचालन, दवा देना और शिफ्ट हैंडओवर दस्तावेज़ीकरण। बाहर के उम्मीदवारों के लिए आवास उपलब्ध।"
+   },
+   "skills": [
+    {
+     "en": "ICU nursing",
+     "hi": "आईसीयू नर्सिंग"
+    },
+    {
+     "en": "Ventilator care",
+     "hi": "वेंटिलेटर देखभाल"
+    },
+    {
+     "en": "Patient monitoring",
+     "hi": "रोगी निगरानी"
+    }
+   ],
+   "qualification": {
+    "en": "GNM / B.Sc. Nursing",
+    "hi": "जीएनएम / बी.एससी. नर्सिंग"
+   },
+   "experience": {
+    "en": "1–3 years",
+    "hi": "1–3 वर्ष"
+   },
+   "applyMode": "center",
+   "contact": "+91 141 4457 220"
+  },
+  {
+   "id": "J-1005",
+   "title": {
+    "en": "Hospital Ward Attendant",
+    "hi": "अस्पताल वार्ड परिचारक"
+   },
+   "employer": {
+    "en": "Government District Hospital",
+    "hi": "राजकीय ज़िला अस्पताल"
+   },
+   "employerId": "E-205",
+   "category": "hospital",
+   "scopes": [
+    "local",
+    "center"
+   ],
+   "city": {
+    "en": "Bhopal",
+    "hi": "भोपाल"
+   },
+   "state": {
+    "en": "Madhya Pradesh",
+    "hi": "मध्य प्रदेश"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 6.9,
+   "centerId": "C-BPL-03",
+   "salary": {
+    "en": "₹14,500 / month",
+    "hi": "₹14,500 / माह"
+   },
+   "employmentType": "contract",
+   "vacancies": 20,
+   "postedDaysAgo": 4,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Assist nursing staff with patient movement, ward hygiene and equipment upkeep. Recruitment is routed entirely through the district employment exchange.",
+    "hi": "रोगी को ले जाने, वार्ड की स्वच्छता और उपकरणों के रखरखाव में नर्सिंग स्टाफ की सहायता। भर्ती पूरी तरह ज़िला रोज़गार कार्यालय के माध्यम से।"
+   },
+   "skills": [
+    {
+     "en": "Patient handling",
+     "hi": "रोगी संभालना"
+    },
+    {
+     "en": "Hygiene protocol",
+     "hi": "स्वच्छता नियम"
+    }
+   ],
+   "qualification": {
+    "en": "Class 10 pass",
+    "hi": "कक्षा 10 उत्तीर्ण"
+   },
+   "experience": {
+    "en": "Not required",
+    "hi": "आवश्यक नहीं"
+   },
+   "applyMode": "center",
+   "contact": "+91 755 2556 118"
+  },
+  {
+   "id": "J-1006",
+   "title": {
+    "en": "Primary School Principal",
+    "hi": "प्राथमिक विद्यालय प्रधानाचार्य"
+   },
+   "employer": {
+    "en": "Green Valley School",
+    "hi": "ग्रीन वैली स्कूल"
+   },
+   "employerId": "E-206",
+   "category": "school",
+   "scopes": [
+    "national"
+   ],
+   "city": {
+    "en": "Dehradun",
+    "hi": "देहरादून"
+   },
+   "state": {
+    "en": "Uttarakhand",
+    "hi": "उत्तराखंड"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": null,
+   "salary": {
+    "en": "₹9,00,000 / year",
+    "hi": "₹9,00,000 / वर्ष"
+   },
+   "employmentType": "full_time",
+   "vacancies": 1,
+   "postedDaysAgo": 6,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Lead a primary wing of 640 students and 38 teachers. Own academic planning, staff appraisal, admissions and CBSE affiliation compliance.",
+    "hi": "640 छात्रों और 38 शिक्षकों वाले प्राथमिक विंग का नेतृत्व। शैक्षणिक योजना, स्टाफ मूल्यांकन, प्रवेश और सीबीएसई संबद्धता अनुपालन की ज़िम्मेदारी।"
+   },
+   "skills": [
+    {
+     "en": "School administration",
+     "hi": "विद्यालय प्रशासन"
+    },
+    {
+     "en": "Team leadership",
+     "hi": "टीम नेतृत्व"
+    },
+    {
+     "en": "CBSE compliance",
+     "hi": "सीबीएसई अनुपालन"
+    }
+   ],
+   "qualification": {
+    "en": "M.A. + B.Ed. with 10 years experience",
+    "hi": "एम.ए. + बी.एड., 10 वर्ष अनुभव सहित"
+   },
+   "experience": {
+    "en": "10+ years",
+    "hi": "10+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "principal.hiring@greenvalley.edu.in"
+  },
+  {
+   "id": "J-1007",
+   "title": {
+    "en": "Assistant Professor – Computer Science",
+    "hi": "सहायक प्राध्यापक – कंप्यूटर विज्ञान"
+   },
+   "employer": {
+    "en": "Nalanda Institute of Technology",
+    "hi": "नालंदा प्रौद्योगिकी संस्थान"
+   },
+   "employerId": "E-207",
+   "category": "college",
+   "scopes": [
+    "national"
+   ],
+   "city": {
+    "en": "Bhubaneswar",
+    "hi": "भुवनेश्वर"
+   },
+   "state": {
+    "en": "Odisha",
+    "hi": "ओडिशा"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": null,
+   "salary": {
+    "en": "₹7,20,000 – ₹9,60,000 / year",
+    "hi": "₹7,20,000 – ₹9,60,000 / वर्ष"
+   },
+   "employmentType": "full_time",
+   "vacancies": 5,
+   "postedDaysAgo": 5,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Deliver B.Tech and M.Tech courses in data structures, operating systems and machine learning. Guide final year projects and publish at least one indexed paper per year.",
+    "hi": "डेटा स्ट्रक्चर, ऑपरेटिंग सिस्टम और मशीन लर्निंग में बी.टेक और एम.टेक पाठ्यक्रम पढ़ाना। अंतिम वर्ष की परियोजनाओं का मार्गदर्शन और प्रति वर्ष कम से कम एक शोध पत्र प्रकाशित करना।"
+   },
+   "skills": [
+    {
+     "en": "Teaching",
+     "hi": "अध्यापन"
+    },
+    {
+     "en": "Machine learning",
+     "hi": "मशीन लर्निंग"
+    },
+    {
+     "en": "Research",
+     "hi": "अनुसंधान"
+    }
+   ],
+   "qualification": {
+    "en": "M.Tech / Ph.D. with NET",
+    "hi": "एम.टेक / पीएच.डी., नेट सहित"
+   },
+   "experience": {
+    "en": "3+ years",
+    "hi": "3+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "recruit@nit-bbsr.ac.in"
+  },
+  {
+   "id": "J-1008",
+   "title": {
+    "en": "Commercial Vehicle Driver",
+    "hi": "व्यावसायिक वाहन चालक"
+   },
+   "employer": {
+    "en": "Bharat Logistics Co.",
+    "hi": "भारत लॉजिस्टिक्स कं."
+   },
+   "employerId": "E-208",
+   "category": "driver",
+   "scopes": [
+    "local",
+    "national"
+   ],
+   "city": {
+    "en": "Nagpur",
+    "hi": "नागपुर"
+   },
+   "state": {
+    "en": "Maharashtra",
+    "hi": "महाराष्ट्र"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 11.3,
+   "salary": {
+    "en": "₹22,000 / month + trip allowance",
+    "hi": "₹22,000 / माह + यात्रा भत्ता"
+   },
+   "employmentType": "full_time",
+   "vacancies": 15,
+   "postedDaysAgo": 2,
+   "verified": false,
+   "licenceSupported": false,
+   "description": {
+    "en": "Long-haul transport on the Nagpur–Hyderabad and Nagpur–Raipur routes. Heavy vehicle licence with at least three years of highway driving is required.",
+    "hi": "नागपुर–हैदराबाद और नागपुर–रायपुर मार्गों पर लंबी दूरी का परिवहन। भारी वाहन लाइसेंस और कम से कम तीन वर्ष का हाईवे ड्राइविंग अनुभव आवश्यक।"
+   },
+   "skills": [
+    {
+     "en": "Heavy vehicle licence",
+     "hi": "भारी वाहन लाइसेंस"
+    },
+    {
+     "en": "Route planning",
+     "hi": "मार्ग योजना"
+    }
+   ],
+   "qualification": {
+    "en": "Class 8 pass + HMV licence",
+    "hi": "कक्षा 8 उत्तीर्ण + एचएमवी लाइसेंस"
+   },
+   "experience": {
+    "en": "3+ years",
+    "hi": "3+ वर्ष"
+   },
+   "applyMode": "walkin",
+   "contact": "+91 91560 33471"
+  },
+  {
+   "id": "J-1009",
+   "title": {
+    "en": "Security Guard – Night Shift",
+    "hi": "सुरक्षा गार्ड – रात्रि पाली"
+   },
+   "employer": {
+    "en": "Sentinel Facility Services",
+    "hi": "सेंटिनल फैसिलिटी सर्विसेज़"
+   },
+   "employerId": "E-209",
+   "category": "security",
+   "scopes": [
+    "local"
+   ],
+   "city": {
+    "en": "Noida",
+    "hi": "नोएडा"
+   },
+   "state": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 4.7,
+   "salary": {
+    "en": "₹18,500 / month",
+    "hi": "₹18,500 / माह"
+   },
+   "employmentType": "full_time",
+   "vacancies": 30,
+   "postedDaysAgo": 1,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Gate duty and patrolling at a corporate park in Sector 62. PSARA-compliant training, uniform and ESI/PF are provided by the company.",
+    "hi": "सेक्टर 62 के कॉर्पोरेट पार्क में गेट ड्यूटी और गश्त। कंपनी द्वारा PSARA अनुरूप प्रशिक्षण, वर्दी और ईएसआई/पीएफ प्रदान किया जाता है।"
+   },
+   "skills": [
+    {
+     "en": "Access control",
+     "hi": "प्रवेश नियंत्रण"
+    },
+    {
+     "en": "Physical fitness",
+     "hi": "शारीरिक फिटनेस"
+    }
+   ],
+   "qualification": {
+    "en": "Class 10 pass",
+    "hi": "कक्षा 10 उत्तीर्ण"
+   },
+   "experience": {
+    "en": "Freshers welcome",
+    "hi": "नए उम्मीदवार भी"
+   },
+   "applyMode": "walkin",
+   "contact": "+91 88264 71190"
+  },
+  {
+   "id": "J-1010",
+   "title": {
+    "en": "React Front-end Developer",
+    "hi": "रिएक्ट फ्रंट-एंड डेवलपर"
+   },
+   "employer": {
+    "en": "Tanvi Systems Pvt. Ltd.",
+    "hi": "तन्वी सिस्टम्स प्रा. लि."
+   },
+   "employerId": "E-210",
+   "category": "it",
+   "scopes": [
+    "local",
+    "national"
+   ],
+   "city": {
+    "en": "Bengaluru",
+    "hi": "बेंगलुरु"
+   },
+   "state": {
+    "en": "Karnataka",
+    "hi": "कर्नाटक"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 12.8,
+   "salary": {
+    "en": "₹12,00,000 – ₹18,00,000 / year",
+    "hi": "₹12,00,000 – ₹18,00,000 / वर्ष"
+   },
+   "employmentType": "full_time",
+   "vacancies": 3,
+   "postedDaysAgo": 2,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Build customer-facing dashboards in React and TypeScript. Work closely with design on a component library and own performance budgets for the main web app.",
+    "hi": "रिएक्ट और टाइपस्क्रिप्ट में ग्राहक-सामना डैशबोर्ड बनाना। कंपोनेंट लाइब्रेरी पर डिज़ाइन टीम के साथ काम और मुख्य वेब ऐप के प्रदर्शन की ज़िम्मेदारी।"
+   },
+   "skills": [
+    {
+     "en": "React",
+     "hi": "रिएक्ट"
+    },
+    {
+     "en": "TypeScript",
+     "hi": "टाइपस्क्रिप्ट"
+    },
+    {
+     "en": "CSS",
+     "hi": "सीएसएस"
+    },
+    {
+     "en": "REST APIs",
+     "hi": "REST एपीआई"
+    }
+   ],
+   "qualification": {
+    "en": "B.E. / B.Tech or equivalent",
+    "hi": "बी.ई. / बी.टेक या समकक्ष"
+   },
+   "experience": {
+    "en": "3–6 years",
+    "hi": "3–6 वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "jobs@tanvisystems.com"
+  },
+  {
+   "id": "J-1011",
+   "title": {
+    "en": "Field Sales Executive",
+    "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव"
+   },
+   "employer": {
+    "en": "Krishi Agro Distributors",
+    "hi": "कृषि एग्रो डिस्ट्रीब्यूटर्स"
+   },
+   "employerId": "E-211",
+   "category": "sales",
+   "scopes": [
+    "local",
+    "national"
+   ],
+   "city": {
+    "en": "Indore",
+    "hi": "इंदौर"
+   },
+   "state": {
+    "en": "Madhya Pradesh",
+    "hi": "मध्य प्रदेश"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 9.2,
+   "salary": {
+    "en": "₹19,000 / month + incentive",
+    "hi": "₹19,000 / माह + प्रोत्साहन"
+   },
+   "employmentType": "full_time",
+   "vacancies": 8,
+   "postedDaysAgo": 3,
+   "verified": false,
+   "licenceSupported": false,
+   "description": {
+    "en": "Visit dealers across four tehsils, take orders for seed and fertiliser, and collect outstanding payments. Two-wheeler and fuel allowance provided.",
+    "hi": "चार तहसीलों के डीलरों से मिलना, बीज व उर्वरक के ऑर्डर लेना और बकाया भुगतान वसूलना। दोपहिया वाहन और ईंधन भत्ता उपलब्ध।"
+   },
+   "skills": [
+    {
+     "en": "Field sales",
+     "hi": "फ़ील्ड सेल्स"
+    },
+    {
+     "en": "Local language",
+     "hi": "स्थानीय भाषा"
+    },
+    {
+     "en": "Order collection",
+     "hi": "ऑर्डर संग्रह"
+    }
+   ],
+   "qualification": {
+    "en": "Class 12 pass",
+    "hi": "कक्षा 12 उत्तीर्ण"
+   },
+   "experience": {
+    "en": "1+ year",
+    "hi": "1+ वर्ष"
+   },
+   "applyMode": "walkin",
+   "contact": "+91 90390 88214"
+  },
+  {
+   "id": "J-1012",
+   "title": {
+    "en": "Site Supervisor – Civil",
+    "hi": "साइट सुपरवाइज़र – सिविल"
+   },
+   "employer": {
+    "en": "Meghdoot Constructions",
+    "hi": "मेघदूत कंस्ट्रक्शंस"
+   },
+   "employerId": "E-212",
+   "category": "construction",
+   "scopes": [
+    "local",
+    "national"
+   ],
+   "city": {
+    "en": "Ahmedabad",
+    "hi": "अहमदाबाद"
+   },
+   "state": {
+    "en": "Gujarat",
+    "hi": "गुजरात"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 15.4,
+   "salary": {
+    "en": "₹32,000 / month",
+    "hi": "₹32,000 / माह"
+   },
+   "employmentType": "contract",
+   "vacancies": 4,
+   "postedDaysAgo": 7,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Supervise labour, material flow and daily progress reporting on a 14-storey residential project. Site accommodation available.",
+    "hi": "14 मंज़िला आवासीय परियोजना पर मज़दूर, सामग्री प्रवाह और दैनिक प्रगति रिपोर्टिंग का पर्यवेक्षण। साइट पर आवास उपलब्ध।"
+   },
+   "skills": [
+    {
+     "en": "Site supervision",
+     "hi": "साइट पर्यवेक्षण"
+    },
+    {
+     "en": "Drawing reading",
+     "hi": "ड्राइंग पढ़ना"
+    },
+    {
+     "en": "Safety norms",
+     "hi": "सुरक्षा मानक"
+    }
+   ],
+   "qualification": {
+    "en": "Diploma in Civil Engineering",
+    "hi": "सिविल इंजीनियरिंग में डिप्लोमा"
+   },
+   "experience": {
+    "en": "4+ years",
+    "hi": "4+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "hr@meghdootcon.in"
+  },
+  {
+   "id": "J-1013",
+   "title": {
+    "en": "Delivery Partner",
+    "hi": "डिलीवरी पार्टनर"
+   },
+   "employer": {
+    "en": "QuickCart Express",
+    "hi": "क्विककार्ट एक्सप्रेस"
+   },
+   "employerId": "E-213",
+   "category": "delivery",
+   "scopes": [
+    "local"
+   ],
+   "city": {
+    "en": "Hyderabad",
+    "hi": "हैदराबाद"
+   },
+   "state": {
+    "en": "Telangana",
+    "hi": "तेलंगाना"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 2.1,
+   "salary": {
+    "en": "₹1,100 / day (incentive linked)",
+    "hi": "₹1,100 / दिन (प्रोत्साहन आधारित)"
+   },
+   "employmentType": "daily_wage",
+   "vacancies": 60,
+   "postedDaysAgo": 1,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Flexible shift delivery within a 6 km radius. Bring your own two-wheeler and driving licence; weekly payout every Monday.",
+    "hi": "6 किमी के दायरे में लचीली शिफ्ट डिलीवरी। अपना दोपहिया वाहन और ड्राइविंग लाइसेंस लाएँ; हर सोमवार साप्ताहिक भुगतान।"
+   },
+   "skills": [
+    {
+     "en": "Two-wheeler riding",
+     "hi": "दोपहिया चलाना"
+    },
+    {
+     "en": "Smartphone use",
+     "hi": "स्मार्टफ़ोन उपयोग"
+    }
+   ],
+   "qualification": {
+    "en": "No formal qualification",
+    "hi": "कोई औपचारिक योग्यता नहीं"
+   },
+   "experience": {
+    "en": "Not required",
+    "hi": "आवश्यक नहीं"
+   },
+   "applyMode": "online",
+   "contact": "+91 70320 11985"
+  },
+  {
+   "id": "J-1014",
+   "title": {
+    "en": "Head Cook – South Indian",
+    "hi": "मुख्य रसोइया – दक्षिण भारतीय"
+   },
+   "employer": {
+    "en": "Annapurna Caterers",
+    "hi": "अन्नपूर्णा केटरर्स"
+   },
+   "employerId": "E-214",
+   "category": "cook",
+   "scopes": [
+    "local"
+   ],
+   "city": {
+    "en": "Chennai",
+    "hi": "चेन्नई"
+   },
+   "state": {
+    "en": "Tamil Nadu",
+    "hi": "तमिलनाडु"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 7.5,
+   "salary": {
+    "en": "₹26,000 / month",
+    "hi": "₹26,000 / माह"
+   },
+   "employmentType": "full_time",
+   "vacancies": 2,
+   "postedDaysAgo": 4,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Run the main kitchen for daily bulk orders of 300–500 meals. Menu planning, stock indent and hygiene compliance under FSSAI norms.",
+    "hi": "300–500 भोजन के दैनिक थोक ऑर्डर के लिए मुख्य रसोई संभालना। मेन्यू योजना, स्टॉक माँग और एफएसएसएआई मानकों के तहत स्वच्छता अनुपालन।"
+   },
+   "skills": [
+    {
+     "en": "Bulk cooking",
+     "hi": "थोक खाना बनाना"
+    },
+    {
+     "en": "Menu planning",
+     "hi": "मेन्यू योजना"
+    },
+    {
+     "en": "Kitchen hygiene",
+     "hi": "रसोई स्वच्छता"
+    }
+   ],
+   "qualification": {
+    "en": "Certificate in catering preferred",
+    "hi": "केटरिंग प्रमाणपत्र वांछनीय"
+   },
+   "experience": {
+    "en": "5+ years",
+    "hi": "5+ वर्ष"
+   },
+   "applyMode": "walkin",
+   "contact": "+91 94440 27718"
+  },
+  {
+   "id": "J-1015",
+   "title": {
+    "en": "Industrial Electrician",
+    "hi": "औद्योगिक इलेक्ट्रीशियन"
+   },
+   "employer": {
+    "en": "Vishwa Engineering Works",
+    "hi": "विश्व इंजीनियरिंग वर्क्स"
+   },
+   "employerId": "E-215",
+   "category": "electrician",
+   "scopes": [
+    "local",
+    "national",
+    "center"
+   ],
+   "city": {
+    "en": "Coimbatore",
+    "hi": "कोयंबटूर"
+   },
+   "state": {
+    "en": "Tamil Nadu",
+    "hi": "तमिलनाडु"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 18.2,
+   "centerId": "C-CBE-04",
+   "salary": {
+    "en": "₹24,000 / month",
+    "hi": "₹24,000 / माह"
+   },
+   "employmentType": "full_time",
+   "vacancies": 10,
+   "postedDaysAgo": 5,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Maintain LT panels, motors and plant wiring across two shifts. ITI Electrician trade with a valid wireman licence is required.",
+    "hi": "दो शिफ्टों में एलटी पैनल, मोटर और प्लांट वायरिंग का रखरखाव। आईटीआई इलेक्ट्रीशियन ट्रेड और वैध वायरमैन लाइसेंस आवश्यक।"
+   },
+   "skills": [
+    {
+     "en": "LT panel maintenance",
+     "hi": "एलटी पैनल रखरखाव"
+    },
+    {
+     "en": "Motor rewinding",
+     "hi": "मोटर रीवाइंडिंग"
+    },
+    {
+     "en": "Preventive maintenance",
+     "hi": "निवारक रखरखाव"
+    }
+   ],
+   "qualification": {
+    "en": "ITI Electrician",
+    "hi": "आईटीआई इलेक्ट्रीशियन"
+   },
+   "experience": {
+    "en": "2+ years",
+    "hi": "2+ वर्ष"
+   },
+   "applyMode": "center",
+   "contact": "+91 422 2668 410"
+  },
+  {
+   "id": "J-1016",
+   "title": {
+    "en": "Construction Foreman",
+    "hi": "निर्माण फोरमैन"
+   },
+   "employer": {
+    "en": "Al Nakheel Contracting",
+    "hi": "अल नखील कॉन्ट्रैक्टिंग"
+   },
+   "employerId": "E-216",
+   "category": "construction",
+   "scopes": [
+    "country"
+   ],
+   "city": {
+    "en": "Dubai",
+    "hi": "दुबई"
+   },
+   "state": {
+    "en": "Dubai",
+    "hi": "दुबई"
+   },
+   "country": {
+    "en": "United Arab Emirates",
+    "hi": "संयुक्त अरब अमीरात"
+   },
+   "countryCode": "AE",
+   "distanceKm": null,
+   "salary": {
+    "en": "AED 4,200 / month + accommodation",
+    "hi": "AED 4,200 / माह + आवास"
+   },
+   "employmentType": "contract",
+   "vacancies": 25,
+   "postedDaysAgo": 2,
+   "verified": true,
+   "licenceSupported": true,
+   "description": {
+    "en": "Two-year contract with free accommodation, transport and annual return airfare. Recruitment handled by an MEA-registered agent; no worker pays a recruitment fee.",
+    "hi": "दो वर्ष का अनुबंध, निःशुल्क आवास, परिवहन और वार्षिक वापसी हवाई किराया सहित। भर्ती एमईए-पंजीकृत एजेंट द्वारा; किसी श्रमिक से भर्ती शुल्क नहीं लिया जाता।"
+   },
+   "skills": [
+    {
+     "en": "Gulf site experience",
+     "hi": "खाड़ी साइट अनुभव"
+    },
+    {
+     "en": "Crew handling",
+     "hi": "टीम प्रबंधन"
+    },
+    {
+     "en": "Basic English",
+     "hi": "बुनियादी अंग्रेज़ी"
+    }
+   ],
+   "qualification": {
+    "en": "Diploma or ITI",
+    "hi": "डिप्लोमा या आईटीआई"
+   },
+   "experience": {
+    "en": "5+ years",
+    "hi": "5+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "+971 4 332 8890"
+  },
+  {
+   "id": "J-1017",
+   "title": {
+    "en": "Registered Nurse – Gulf Placement",
+    "hi": "पंजीकृत नर्स – खाड़ी नियुक्ति"
+   },
+   "employer": {
+    "en": "Gulf Care Medical Group",
+    "hi": "गल्फ केयर मेडिकल ग्रुप"
+   },
+   "employerId": "E-217",
+   "category": "nurse",
+   "scopes": [
+    "country"
+   ],
+   "city": {
+    "en": "Riyadh",
+    "hi": "रियाद"
+   },
+   "state": {
+    "en": "Riyadh Province",
+    "hi": "रियाद प्रांत"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "hi": "सऊदी अरब"
+   },
+   "countryCode": "SA",
+   "distanceKm": null,
+   "salary": {
+    "en": "SAR 6,500 / month",
+    "hi": "SAR 6,500 / माह"
+   },
+   "employmentType": "contract",
+   "vacancies": 40,
+   "postedDaysAgo": 3,
+   "verified": true,
+   "licenceSupported": true,
+   "description": {
+    "en": "Prometric and DataFlow support provided. Family status available after one year. Only licensed Indian recruiting agents may process these applications.",
+    "hi": "प्रोमेट्रिक और डेटाफ्लो सहायता उपलब्ध। एक वर्ष बाद परिवार स्थिति उपलब्ध। इन आवेदनों को केवल लाइसेंसधारी भारतीय भर्ती एजेंट ही संसाधित कर सकते हैं।"
+   },
+   "skills": [
+    {
+     "en": "Prometric cleared",
+     "hi": "प्रोमेट्रिक उत्तीर्ण"
+    },
+    {
+     "en": "Critical care",
+     "hi": "क्रिटिकल केयर"
+    },
+    {
+     "en": "English communication",
+     "hi": "अंग्रेज़ी संवाद"
+    }
+   ],
+   "qualification": {
+    "en": "B.Sc. Nursing + 2 years",
+    "hi": "बी.एससी. नर्सिंग + 2 वर्ष"
+   },
+   "experience": {
+    "en": "2+ years",
+    "hi": "2+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "+91 484 2377 900"
+  },
+  {
+   "id": "J-1018",
+   "title": {
+    "en": "Care Assistant – NHS Partner Home",
+    "hi": "केयर असिस्टेंट – एनएचएस साझेदार होम"
+   },
+   "employer": {
+    "en": "Rosewood Care Homes",
+    "hi": "रोज़वुड केयर होम्स"
+   },
+   "employerId": "E-218",
+   "category": "hospital",
+   "scopes": [
+    "country"
+   ],
+   "city": {
+    "en": "Manchester",
+    "hi": "मैनचेस्टर"
+   },
+   "state": {
+    "en": "England",
+    "hi": "इंग्लैंड"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "hi": "यूनाइटेड किंगडम"
+   },
+   "countryCode": "GB",
+   "distanceKm": null,
+   "salary": {
+    "en": "£23,400 / year",
+    "hi": "£23,400 / वर्ष"
+   },
+   "employmentType": "full_time",
+   "vacancies": 18,
+   "postedDaysAgo": 6,
+   "verified": true,
+   "licenceSupported": true,
+   "description": {
+    "en": "Health and Care Worker visa sponsorship available. IELTS 5.5 overall required. Certificate of sponsorship issued after a video interview.",
+    "hi": "हेल्थ एंड केयर वर्कर वीज़ा प्रायोजन उपलब्ध। कुल IELTS 5.5 आवश्यक। वीडियो साक्षात्कार के बाद प्रायोजन प्रमाणपत्र जारी।"
+   },
+   "skills": [
+    {
+     "en": "Elderly care",
+     "hi": "वृद्ध देखभाल"
+    },
+    {
+     "en": "IELTS 5.5",
+     "hi": "IELTS 5.5"
+    },
+    {
+     "en": "Empathy",
+     "hi": "सहानुभूति"
+    }
+   ],
+   "qualification": {
+    "en": "Any graduate / GNM",
+    "hi": "कोई भी स्नातक / जीएनएम"
+   },
+   "experience": {
+    "en": "1+ year",
+    "hi": "1+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "+91 22 6789 1200"
+  },
+  {
+   "id": "J-1019",
+   "title": {
+    "en": "Welder – 6G Certified",
+    "hi": "वेल्डर – 6G प्रमाणित"
+   },
+   "employer": {
+    "en": "Doha Industrial Services",
+    "hi": "दोहा इंडस्ट्रियल सर्विसेज़"
+   },
+   "employerId": "E-219",
+   "category": "construction",
+   "scopes": [
+    "country"
+   ],
+   "city": {
+    "en": "Doha",
+    "hi": "दोहा"
+   },
+   "state": {
+    "en": "Ad-Dawhah",
+    "hi": "अद-दौहा"
+   },
+   "country": {
+    "en": "Qatar",
+    "hi": "क़तर"
+   },
+   "countryCode": "QA",
+   "distanceKm": null,
+   "salary": {
+    "en": "QAR 3,800 / month",
+    "hi": "QAR 3,800 / माह"
+   },
+   "employmentType": "contract",
+   "vacancies": 35,
+   "postedDaysAgo": 8,
+   "verified": true,
+   "licenceSupported": true,
+   "description": {
+    "en": "Trade test at Mumbai and Chennai centres. eMigrate clearance is mandatory; the employer bears visa, medical and ticket costs.",
+    "hi": "मुंबई और चेन्नई केंद्रों पर ट्रेड टेस्ट। ई-माइग्रेट क्लीयरेंस अनिवार्य; वीज़ा, मेडिकल और टिकट का खर्च नियोक्ता वहन करता है।"
+   },
+   "skills": [
+    {
+     "en": "6G welding",
+     "hi": "6G वेल्डिंग"
+    },
+    {
+     "en": "Pipe fabrication",
+     "hi": "पाइप निर्माण"
+    },
+    {
+     "en": "Blueprint reading",
+     "hi": "ब्लूप्रिंट पढ़ना"
+    }
+   ],
+   "qualification": {
+    "en": "ITI Welder + certification",
+    "hi": "आईटीआई वेल्डर + प्रमाणन"
+   },
+   "experience": {
+    "en": "4+ years",
+    "hi": "4+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "+91 22 4092 5511"
+  },
+  {
+   "id": "J-1020",
+   "title": {
+    "en": "Hotel Housekeeping Supervisor",
+    "hi": "होटल हाउसकीपिंग सुपरवाइज़र"
+   },
+   "employer": {
+    "en": "Marina Bay Hospitality",
+    "hi": "मरीना बे हॉस्पिटैलिटी"
+   },
+   "employerId": "E-220",
+   "category": "maid",
+   "scopes": [
+    "country"
+   ],
+   "city": {
+    "en": "Singapore",
+    "hi": "सिंगापुर"
+   },
+   "state": {
+    "en": "Central Region",
+    "hi": "मध्य क्षेत्र"
+   },
+   "country": {
+    "en": "Singapore",
+    "hi": "सिंगापुर"
+   },
+   "countryCode": "SG",
+   "distanceKm": null,
+   "salary": {
+    "en": "SGD 2,300 / month",
+    "hi": "SGD 2,300 / माह"
+   },
+   "employmentType": "contract",
+   "vacancies": 12,
+   "postedDaysAgo": 9,
+   "verified": true,
+   "licenceSupported": true,
+   "description": {
+    "en": "Supervise a housekeeping team of 20 at a 400-room property. S-Pass sponsorship provided for candidates with hotel experience.",
+    "hi": "400 कमरों की संपत्ति पर 20 सदस्यों की हाउसकीपिंग टीम का पर्यवेक्षण। होटल अनुभव वाले उम्मीदवारों के लिए एस-पास प्रायोजन।"
+   },
+   "skills": [
+    {
+     "en": "Housekeeping ops",
+     "hi": "हाउसकीपिंग संचालन"
+    },
+    {
+     "en": "Team supervision",
+     "hi": "टीम पर्यवेक्षण"
+    },
+    {
+     "en": "English communication",
+     "hi": "अंग्रेज़ी संवाद"
+    }
+   ],
+   "qualification": {
+    "en": "Diploma in Hotel Management",
+    "hi": "होटल प्रबंधन में डिप्लोमा"
+   },
+   "experience": {
+    "en": "3+ years",
+    "hi": "3+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "+91 11 4155 8080"
+  },
+  {
+   "id": "J-1021",
+   "title": {
+    "en": "Anganwadi Worker",
+    "hi": "आंगनवाड़ी कार्यकर्ता"
+   },
+   "employer": {
+    "en": "Women & Child Development Dept.",
+    "hi": "महिला एवं बाल विकास विभाग"
+   },
+   "employerId": "E-221",
+   "category": "govt",
+   "scopes": [
+    "local",
+    "national",
+    "center"
+   ],
+   "city": {
+    "en": "Patna",
+    "hi": "पटना"
+   },
+   "state": {
+    "en": "Bihar",
+    "hi": "बिहार"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 5.8,
+   "centerId": "C-PAT-05",
+   "salary": {
+    "en": "₹11,500 / month (honorarium)",
+    "hi": "₹11,500 / माह (मानदेय)"
+   },
+   "employmentType": "govt",
+   "vacancies": 214,
+   "postedDaysAgo": 3,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Run a village anganwadi centre covering nutrition, pre-school education and immunisation follow-up. Only women residents of the concerned panchayat may apply.",
+    "hi": "पोषण, पूर्व-विद्यालय शिक्षा और टीकाकरण अनुवर्तन सहित ग्राम आंगनवाड़ी केंद्र संचालित करना। केवल संबंधित पंचायत की महिला निवासी आवेदन कर सकती हैं।"
+   },
+   "skills": [
+    {
+     "en": "Community outreach",
+     "hi": "सामुदायिक संपर्क"
+    },
+    {
+     "en": "Record keeping",
+     "hi": "अभिलेख रखना"
+    }
+   ],
+   "qualification": {
+    "en": "Class 12 pass",
+    "hi": "कक्षा 12 उत्तीर्ण"
+   },
+   "experience": {
+    "en": "Not required",
+    "hi": "आवश्यक नहीं"
+   },
+   "applyMode": "center",
+   "contact": "+91 612 2215 330"
+  },
+  {
+   "id": "J-1022",
+   "title": {
+    "en": "Primary Teacher (TET qualified)",
+    "hi": "प्राथमिक शिक्षक (टीईटी उत्तीर्ण)"
+   },
+   "employer": {
+    "en": "Zila Parishad Schools",
+    "hi": "ज़िला परिषद विद्यालय"
+   },
+   "employerId": "E-222",
+   "category": "teacher",
+   "scopes": [
+    "national",
+    "center"
+   ],
+   "city": {
+    "en": "Nashik",
+    "hi": "नाशिक"
+   },
+   "state": {
+    "en": "Maharashtra",
+    "hi": "महाराष्ट्र"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": null,
+   "centerId": "C-NSK-06",
+   "salary": {
+    "en": "₹29,200 (Level 6 pay matrix)",
+    "hi": "₹29,200 (लेवल 6 वेतन मैट्रिक्स)"
+   },
+   "employmentType": "govt",
+   "vacancies": 96,
+   "postedDaysAgo": 4,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Teach classes I to V in Marathi and semi-English medium schools. Appointment through the district employment exchange merit list.",
+    "hi": "मराठी और सेमी-इंग्लिश माध्यम विद्यालयों में कक्षा I से V तक पढ़ाना। ज़िला रोज़गार कार्यालय की मेरिट सूची के माध्यम से नियुक्ति।"
+   },
+   "skills": [
+    {
+     "en": "TET qualified",
+     "hi": "टीईटी उत्तीर्ण"
+    },
+    {
+     "en": "Marathi",
+     "hi": "मराठी"
+    },
+    {
+     "en": "Child pedagogy",
+     "hi": "बाल शिक्षाशास्त्र"
+    }
+   ],
+   "qualification": {
+    "en": "D.El.Ed. / B.Ed. + TET",
+    "hi": "डी.एल.एड. / बी.एड. + टीईटी"
+   },
+   "experience": {
+    "en": "Freshers welcome",
+    "hi": "नए उम्मीदवार भी"
+   },
+   "applyMode": "center",
+   "contact": "+91 253 2317 004"
+  },
+  {
+   "id": "J-1023",
+   "title": {
+    "en": "Lab Technician",
+    "hi": "प्रयोगशाला तकनीशियन"
+   },
+   "employer": {
+    "en": "Sanjeevani Diagnostics",
+    "hi": "संजीवनी डायग्नोस्टिक्स"
+   },
+   "employerId": "E-204",
+   "category": "hospital",
+   "scopes": [
+    "local",
+    "national"
+   ],
+   "city": {
+    "en": "Kanpur",
+    "hi": "कानपुर"
+   },
+   "state": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 13.7,
+   "salary": {
+    "en": "₹21,000 / month",
+    "hi": "₹21,000 / माह"
+   },
+   "employmentType": "full_time",
+   "vacancies": 5,
+   "postedDaysAgo": 2,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Sample collection, haematology and biochemistry analyser operation, and daily quality control logging at a NABL-accredited lab.",
+    "hi": "एनएबीएल-मान्यता प्राप्त प्रयोगशाला में नमूना संग्रह, हीमेटोलॉजी व बायोकेमिस्ट्री एनालाइज़र संचालन और दैनिक गुणवत्ता नियंत्रण अभिलेखन।"
+   },
+   "skills": [
+    {
+     "en": "Phlebotomy",
+     "hi": "फ़्लेबोटॉमी"
+    },
+    {
+     "en": "Analyser operation",
+     "hi": "एनालाइज़र संचालन"
+    },
+    {
+     "en": "Quality control",
+     "hi": "गुणवत्ता नियंत्रण"
+    }
+   ],
+   "qualification": {
+    "en": "DMLT / B.Sc. MLT",
+    "hi": "डीएमएलटी / बी.एससी. एमएलटी"
+   },
+   "experience": {
+    "en": "1+ year",
+    "hi": "1+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "+91 512 2554 118"
+  },
+  {
+   "id": "J-1024",
+   "title": {
+    "en": "Part-time Home Tutor",
+    "hi": "अंशकालिक गृह शिक्षक"
+   },
+   "employer": {
+    "en": "Vidya Home Tuitions",
+    "hi": "विद्या होम ट्यूशन्स"
+   },
+   "employerId": "E-223",
+   "category": "teacher",
+   "scopes": [
+    "local"
+   ],
+   "city": {
+    "en": "Kolkata",
+    "hi": "कोलकाता"
+   },
+   "state": {
+    "en": "West Bengal",
+    "hi": "पश्चिम बंगाल"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": 2.8,
+   "salary": {
+    "en": "₹600 / hour",
+    "hi": "₹600 / घंटा"
+   },
+   "employmentType": "part_time",
+   "vacancies": 22,
+   "postedDaysAgo": 1,
+   "verified": false,
+   "licenceSupported": false,
+   "description": {
+    "en": "Evening tuition for classes VIII to X in Science and Mathematics. Choose your own slots; students are assigned within 4 km of your locality.",
+    "hi": "कक्षा VIII से X तक विज्ञान और गणित की शाम की ट्यूशन। अपने समय स्वयं चुनें; छात्र आपके क्षेत्र के 4 किमी भीतर सौंपे जाते हैं।"
+   },
+   "skills": [
+    {
+     "en": "Science",
+     "hi": "विज्ञान"
+    },
+    {
+     "en": "Mathematics",
+     "hi": "गणित"
+    },
+    {
+     "en": "Bengali / English",
+     "hi": "बांग्ला / अंग्रेज़ी"
+    }
+   ],
+   "qualification": {
+    "en": "Graduate in any stream",
+    "hi": "किसी भी विषय में स्नातक"
+   },
+   "experience": {
+    "en": "Freshers welcome",
+    "hi": "नए उम्मीदवार भी"
+   },
+   "applyMode": "online",
+   "contact": "+91 98300 55471"
+  },
+  {
+   "id": "J-1025",
+   "title": {
+    "en": "College Librarian",
+    "hi": "कॉलेज पुस्तकालयाध्यक्ष"
+   },
+   "employer": {
+    "en": "Government Degree College",
+    "hi": "राजकीय स्नातक महाविद्यालय"
+   },
+   "employerId": "E-224",
+   "category": "college",
+   "scopes": [
+    "national",
+    "center"
+   ],
+   "city": {
+    "en": "Varanasi",
+    "hi": "वाराणसी"
+   },
+   "state": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   "country": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "countryCode": "IN",
+   "distanceKm": null,
+   "centerId": "C-VNS-07",
+   "salary": {
+    "en": "₹57,700 (Level 10 pay matrix)",
+    "hi": "₹57,700 (लेवल 10 वेतन मैट्रिक्स)"
+   },
+   "employmentType": "govt",
+   "vacancies": 2,
+   "postedDaysAgo": 10,
+   "verified": true,
+   "licenceSupported": false,
+   "description": {
+    "en": "Manage a 42,000 volume collection, digital journal subscriptions and the KOHA catalogue. NET in Library Science is compulsory.",
+    "hi": "42,000 पुस्तकों का संग्रह, डिजिटल जर्नल सदस्यता और KOHA सूचीकरण का प्रबंधन। पुस्तकालय विज्ञान में नेट अनिवार्य।"
+   },
+   "skills": [
+    {
+     "en": "Library science",
+     "hi": "पुस्तकालय विज्ञान"
+    },
+    {
+     "en": "KOHA / digital catalogue",
+     "hi": "KOHA / डिजिटल सूची"
+    }
+   ],
+   "qualification": {
+    "en": "M.Lib.I.Sc. + NET",
+    "hi": "एम.लिब.आई.एससी. + नेट"
+   },
+   "experience": {
+    "en": "2+ years",
+    "hi": "2+ वर्ष"
+   },
+   "applyMode": "center",
+   "contact": "+91 542 2368 117"
+  },
+  {
+   "id": "J-1026",
+   "title": {
+    "en": "Software Support Engineer",
+    "hi": "सॉफ़्टवेयर सपोर्ट इंजीनियर"
+   },
+   "employer": {
+    "en": "Northline Tech Services",
+    "hi": "नॉर्थलाइन टेक सर्विसेज़"
+   },
+   "employerId": "E-225",
+   "category": "it",
+   "scopes": [
+    "country"
+   ],
+   "city": {
+    "en": "Toronto",
+    "hi": "टोरंटो"
+   },
+   "state": {
+    "en": "Ontario",
+    "hi": "ओंटारियो"
+   },
+   "country": {
+    "en": "Canada",
+    "hi": "कनाडा"
+   },
+   "countryCode": "CA",
+   "distanceKm": null,
+   "salary": {
+    "en": "CAD 62,000 / year",
+    "hi": "CAD 62,000 / वर्ष"
+   },
+   "employmentType": "full_time",
+   "vacancies": 6,
+   "postedDaysAgo": 11,
+   "verified": true,
+   "licenceSupported": true,
+   "description": {
+    "en": "LMIA-backed role supporting enterprise SaaS customers across North American hours. Relocation assistance and dependent visa support provided.",
+    "hi": "उत्तर अमेरिकी समय में एंटरप्राइज़ SaaS ग्राहकों का समर्थन करने वाली LMIA-समर्थित भूमिका। स्थानांतरण सहायता और आश्रित वीज़ा सहायता उपलब्ध।"
+   },
+   "skills": [
+    {
+     "en": "SQL",
+     "hi": "एसक्यूएल"
+    },
+    {
+     "en": "Troubleshooting",
+     "hi": "समस्या निवारण"
+    },
+    {
+     "en": "Customer support",
+     "hi": "ग्राहक सहायता"
+    }
+   ],
+   "qualification": {
+    "en": "B.Tech / BCA / MCA",
+    "hi": "बी.टेक / बीसीए / एमसीए"
+   },
+   "experience": {
+    "en": "3+ years",
+    "hi": "3+ वर्ष"
+   },
+   "applyMode": "online",
+   "contact": "+91 80 4711 6600"
+  }
+ ],
+ "GOVT_VACANCIES": [
+  {
+   "id": "G-01",
+   "department": {
+    "en": "Staff Selection Commission",
+    "hi": "कर्मचारी चयन आयोग"
+   },
+   "title": {
+    "en": "Combined Graduate Level Examination",
+    "hi": "संयुक्त स्नातक स्तरीय परीक्षा"
+   },
+   "posts": 17727,
+   "qualification": {
+    "en": "Bachelor's degree in any discipline",
+    "hi": "किसी भी विषय में स्नातक"
+   },
+   "ageLimit": {
+    "en": "18 – 32 years",
+    "hi": "18 – 32 वर्ष"
+   },
+   "fee": {
+    "en": "₹100 (waived for SC/ST/women)",
+    "hi": "₹100 (एससी/एसटी/महिला के लिए निःशुल्क)"
+   },
+   "lastDate": "2026-09-04",
+   "examDate": "2026-11-12",
+   "level": {
+    "en": "Central",
+    "hi": "केंद्रीय"
+   },
+   "state": {
+    "en": "All India",
+    "hi": "अखिल भारतीय"
+   },
+   "notificationNo": "SSC/CGL/2026-27/01"
+  },
+  {
+   "id": "G-02",
+   "department": {
+    "en": "Indian Railways – RRB",
+    "hi": "भारतीय रेलवे – आरआरबी"
+   },
+   "title": {
+    "en": "Assistant Loco Pilot (ALP)",
+    "hi": "सहायक लोको पायलट (एएलपी)"
+   },
+   "posts": 9482,
+   "qualification": {
+    "en": "Class 10 + ITI in notified trade",
+    "hi": "कक्षा 10 + अधिसूचित ट्रेड में आईटीआई"
+   },
+   "ageLimit": {
+    "en": "18 – 30 years",
+    "hi": "18 – 30 वर्ष"
+   },
+   "fee": {
+    "en": "₹500 (₹250 refundable)",
+    "hi": "₹500 (₹250 वापसी योग्य)"
+   },
+   "lastDate": "2026-08-28",
+   "examDate": "2026-10-20",
+   "level": {
+    "en": "Central",
+    "hi": "केंद्रीय"
+   },
+   "state": {
+    "en": "All India",
+    "hi": "अखिल भारतीय"
+   },
+   "notificationNo": "CEN-02/2026"
+  },
+  {
+   "id": "G-03",
+   "department": {
+    "en": "Institute of Banking Personnel Selection",
+    "hi": "बैंकिंग कार्मिक चयन संस्थान"
+   },
+   "title": {
+    "en": "Probationary Officer – PO/MT XVI",
+    "hi": "परिवीक्षाधीन अधिकारी – पीओ/एमटी XVI"
+   },
+   "posts": 4855,
+   "qualification": {
+    "en": "Graduate with 60% marks",
+    "hi": "60% अंकों सहित स्नातक"
+   },
+   "ageLimit": {
+    "en": "20 – 30 years",
+    "hi": "20 – 30 वर्ष"
+   },
+   "fee": {
+    "en": "₹850",
+    "hi": "₹850"
+   },
+   "lastDate": "2026-08-21",
+   "examDate": "2026-09-27",
+   "level": {
+    "en": "Central",
+    "hi": "केंद्रीय"
+   },
+   "state": {
+    "en": "All India",
+    "hi": "अखिल भारतीय"
+   },
+   "notificationNo": "IBPS/CRP-PO/XVI"
+  },
+  {
+   "id": "G-04",
+   "department": {
+    "en": "UP Public Service Commission",
+    "hi": "उत्तर प्रदेश लोक सेवा आयोग"
+   },
+   "title": {
+    "en": "Combined State / Upper Subordinate Services",
+    "hi": "संयुक्त राज्य / उच्चतर अधीनस्थ सेवा"
+   },
+   "posts": 412,
+   "qualification": {
+    "en": "Bachelor's degree",
+    "hi": "स्नातक उपाधि"
+   },
+   "ageLimit": {
+    "en": "21 – 40 years",
+    "hi": "21 – 40 वर्ष"
+   },
+   "fee": {
+    "en": "₹125",
+    "hi": "₹125"
+   },
+   "lastDate": "2026-09-15",
+   "examDate": "2026-12-07",
+   "level": {
+    "en": "State",
+    "hi": "राज्य"
+   },
+   "state": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   "notificationNo": "UPPSC/PCS/A-1/2026"
+  },
+  {
+   "id": "G-05",
+   "department": {
+    "en": "Ministry of Health & Family Welfare",
+    "hi": "स्वास्थ्य एवं परिवार कल्याण मंत्रालय"
+   },
+   "title": {
+    "en": "Senior Resident – Central Hospitals",
+    "hi": "वरिष्ठ रेजिडेंट – केंद्रीय अस्पताल"
+   },
+   "posts": 268,
+   "qualification": {
+    "en": "MD / MS / DNB in relevant speciality",
+    "hi": "संबंधित विशेषज्ञता में एमडी / एमएस / डीएनबी"
+   },
+   "ageLimit": {
+    "en": "Up to 45 years",
+    "hi": "45 वर्ष तक"
+   },
+   "fee": {
+    "en": "₹1,000",
+    "hi": "₹1,000"
+   },
+   "lastDate": "2026-08-30",
+   "examDate": "2026-09-18",
+   "level": {
+    "en": "Central",
+    "hi": "केंद्रीय"
+   },
+   "state": {
+    "en": "All India",
+    "hi": "अखिल भारतीय"
+   },
+   "notificationNo": "MOHFW/SR/2026/14"
+  },
+  {
+   "id": "G-06",
+   "department": {
+    "en": "Kendriya Vidyalaya Sangathan",
+    "hi": "केंद्रीय विद्यालय संगठन"
+   },
+   "title": {
+    "en": "PGT / TGT / PRT Recruitment",
+    "hi": "पीजीटी / टीजीटी / पीआरटी भर्ती"
+   },
+   "posts": 7212,
+   "qualification": {
+    "en": "Post-graduate / graduate with B.Ed. + CTET",
+    "hi": "स्नातकोत्तर / स्नातक, बी.एड. + सीटीईटी सहित"
+   },
+   "ageLimit": {
+    "en": "Up to 40 years",
+    "hi": "40 वर्ष तक"
+   },
+   "fee": {
+    "en": "₹1,500",
+    "hi": "₹1,500"
+   },
+   "lastDate": "2026-09-10",
+   "examDate": "2026-11-02",
+   "level": {
+    "en": "Central",
+    "hi": "केंद्रीय"
+   },
+   "state": {
+    "en": "All India",
+    "hi": "अखिल भारतीय"
+   },
+   "notificationNo": "KVS/RECT/2026-01"
+  },
+  {
+   "id": "G-07",
+   "department": {
+    "en": "Bihar Police Subordinate Services",
+    "hi": "बिहार पुलिस अधीनस्थ सेवा"
+   },
+   "title": {
+    "en": "Police Sub-Inspector",
+    "hi": "पुलिस अवर निरीक्षक"
+   },
+   "posts": 1875,
+   "qualification": {
+    "en": "Bachelor's degree",
+    "hi": "स्नातक उपाधि"
+   },
+   "ageLimit": {
+    "en": "20 – 37 years",
+    "hi": "20 – 37 वर्ष"
+   },
+   "fee": {
+    "en": "₹700",
+    "hi": "₹700"
+   },
+   "lastDate": "2026-08-25",
+   "examDate": "2026-10-05",
+   "level": {
+    "en": "State",
+    "hi": "राज्य"
+   },
+   "state": {
+    "en": "Bihar",
+    "hi": "बिहार"
+   },
+   "notificationNo": "BPSSC/SI/03-2026"
+  },
+  {
+   "id": "G-08",
+   "department": {
+    "en": "National Health Mission – Rajasthan",
+    "hi": "राष्ट्रीय स्वास्थ्य मिशन – राजस्थान"
+   },
+   "title": {
+    "en": "Community Health Officer",
+    "hi": "सामुदायिक स्वास्थ्य अधिकारी"
+   },
+   "posts": 3531,
+   "qualification": {
+    "en": "B.Sc. Nursing / GNM with CCH",
+    "hi": "बी.एससी. नर्सिंग / जीएनएम, सीसीएच सहित"
+   },
+   "ageLimit": {
+    "en": "21 – 45 years",
+    "hi": "21 – 45 वर्ष"
+   },
+   "fee": {
+    "en": "₹300",
+    "hi": "₹300"
+   },
+   "lastDate": "2026-09-01",
+   "examDate": "2026-10-12",
+   "level": {
+    "en": "State",
+    "hi": "राज्य"
+   },
+   "state": {
+    "en": "Rajasthan",
+    "hi": "राजस्थान"
+   },
+   "notificationNo": "NHM-RAJ/CHO/2026"
+  },
+  {
+   "id": "G-09",
+   "department": {
+    "en": "India Post",
+    "hi": "भारतीय डाक"
+   },
+   "title": {
+    "en": "Gramin Dak Sevak (GDS)",
+    "hi": "ग्रामीण डाक सेवक (जीडीएस)"
+   },
+   "posts": 21413,
+   "qualification": {
+    "en": "Class 10 with Mathematics and English",
+    "hi": "गणित व अंग्रेज़ी सहित कक्षा 10"
+   },
+   "ageLimit": {
+    "en": "18 – 40 years",
+    "hi": "18 – 40 वर्ष"
+   },
+   "fee": {
+    "en": "₹100",
+    "hi": "₹100"
+   },
+   "lastDate": "2026-08-19",
+   "examDate": "2026-09-05",
+   "level": {
+    "en": "Central",
+    "hi": "केंद्रीय"
+   },
+   "state": {
+    "en": "All India",
+    "hi": "अखिल भारतीय"
+   },
+   "notificationNo": "GDS/ONLINE/2026-II"
+  },
+  {
+   "id": "G-10",
+   "department": {
+    "en": "Delhi Subordinate Services Selection Board",
+    "hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड"
+   },
+   "title": {
+    "en": "Junior Engineer (Civil / Electrical)",
+    "hi": "कनिष्ठ अभियंता (सिविल / विद्युत)"
+   },
+   "posts": 964,
+   "qualification": {
+    "en": "Diploma or degree in Engineering",
+    "hi": "इंजीनियरिंग में डिप्लोमा या डिग्री"
+   },
+   "ageLimit": {
+    "en": "18 – 32 years",
+    "hi": "18 – 32 वर्ष"
+   },
+   "fee": {
+    "en": "₹100",
+    "hi": "₹100"
+   },
+   "lastDate": "2026-09-08",
+   "examDate": "2026-11-22",
+   "level": {
+    "en": "State",
+    "hi": "राज्य"
+   },
+   "state": {
+    "en": "Delhi",
+    "hi": "दिल्ली"
+   },
+   "notificationNo": "DSSSB/05/2026"
+  }
+ ],
+ "AGENCIES": [
+  {
+   "id": "A-01",
+   "name": {
+    "en": "Sagar Overseas Manpower",
+    "hi": "सागर ओवरसीज़ मैनपावर"
+   },
+   "licenceNo": "B-0918/DEL/PER/1000+/5/8842/2019",
+   "city": {
+    "en": "New Delhi",
+    "hi": "नई दिल्ली"
+   },
+   "state": {
+    "en": "Delhi",
+    "hi": "दिल्ली"
+   },
+   "since": 2011,
+   "rating": 4.6,
+   "placements": 12840,
+   "status": "active",
+   "services": [
+    {
+     "en": "Document attestation",
+     "hi": "दस्तावेज़ सत्यापन"
+    },
+    {
+     "en": "eMigrate clearance",
+     "hi": "ई-माइग्रेट क्लीयरेंस"
+    },
+    {
+     "en": "Pre-departure briefing",
+     "hi": "प्रस्थान-पूर्व जानकारी"
+    }
+   ],
+   "countries": [
+    {
+     "en": "UAE",
+     "hi": "यूएई"
+    },
+    {
+     "en": "Qatar",
+     "hi": "क़तर"
+    },
+    {
+     "en": "Saudi Arabia",
+     "hi": "सऊदी अरब"
+    }
+   ],
+   "phone": "+91 11 4155 8080"
+  },
+  {
+   "id": "A-02",
+   "name": {
+    "en": "Kerala Care Recruiters",
+    "hi": "केरल केयर रिक्रूटर्स"
+   },
+   "licenceNo": "B-1132/KER/PER/1000+/5/9014/2016",
+   "city": {
+    "en": "Kochi",
+    "hi": "कोच्चि"
+   },
+   "state": {
+    "en": "Kerala",
+    "hi": "केरल"
+   },
+   "since": 2008,
+   "rating": 4.8,
+   "placements": 21470,
+   "status": "active",
+   "services": [
+    {
+     "en": "Nursing licence support",
+     "hi": "नर्सिंग लाइसेंस सहायता"
+    },
+    {
+     "en": "Prometric coaching",
+     "hi": "प्रोमेट्रिक कोचिंग"
+    },
+    {
+     "en": "DataFlow verification",
+     "hi": "डेटाफ्लो सत्यापन"
+    }
+   ],
+   "countries": [
+    {
+     "en": "United Kingdom",
+     "hi": "यूनाइटेड किंगडम"
+    },
+    {
+     "en": "Ireland",
+     "hi": "आयरलैंड"
+    },
+    {
+     "en": "Saudi Arabia",
+     "hi": "सऊदी अरब"
+    }
+   ],
+   "phone": "+91 484 2377 900"
+  },
+  {
+   "id": "A-03",
+   "name": {
+    "en": "Deccan Skilled Placements",
+    "hi": "दक्कन स्किल्ड प्लेसमेंट्स"
+   },
+   "licenceNo": "B-0774/TEL/PER/1000+/5/8120/2018",
+   "city": {
+    "en": "Hyderabad",
+    "hi": "हैदराबाद"
+   },
+   "state": {
+    "en": "Telangana",
+    "hi": "तेलंगाना"
+   },
+   "since": 2014,
+   "rating": 4.3,
+   "placements": 7620,
+   "status": "active",
+   "services": [
+    {
+     "en": "Trade test arrangement",
+     "hi": "ट्रेड टेस्ट व्यवस्था"
+    },
+    {
+     "en": "Skill certification",
+     "hi": "कौशल प्रमाणन"
+    },
+    {
+     "en": "Visa processing",
+     "hi": "वीज़ा प्रक्रिया"
+    }
+   ],
+   "countries": [
+    {
+     "en": "Qatar",
+     "hi": "क़तर"
+    },
+    {
+     "en": "Kuwait",
+     "hi": "कुवैत"
+    },
+    {
+     "en": "Oman",
+     "hi": "ओमान"
+    }
+   ],
+   "phone": "+91 40 2789 4411"
+  },
+  {
+   "id": "A-04",
+   "name": {
+    "en": "Mumbai Maritime & Industrial",
+    "hi": "मुंबई मैरिटाइम एंड इंडस्ट्रियल"
+   },
+   "licenceNo": "B-0451/MAH/PER/1000+/5/7733/2013",
+   "city": {
+    "en": "Mumbai",
+    "hi": "मुंबई"
+   },
+   "state": {
+    "en": "Maharashtra",
+    "hi": "महाराष्ट्र"
+   },
+   "since": 2005,
+   "rating": 4.5,
+   "placements": 18930,
+   "status": "active",
+   "services": [
+    {
+     "en": "Seafarer documentation",
+     "hi": "नाविक दस्तावेज़ीकरण"
+    },
+    {
+     "en": "Medical coordination",
+     "hi": "मेडिकल समन्वय"
+    },
+    {
+     "en": "Contract vetting",
+     "hi": "अनुबंध जाँच"
+    }
+   ],
+   "countries": [
+    {
+     "en": "Singapore",
+     "hi": "सिंगापुर"
+    },
+    {
+     "en": "Qatar",
+     "hi": "क़तर"
+    },
+    {
+     "en": "Netherlands",
+     "hi": "नीदरलैंड"
+    }
+   ],
+   "phone": "+91 22 4092 5511"
+  },
+  {
+   "id": "A-05",
+   "name": {
+    "en": "Punjab Global Careers",
+    "hi": "पंजाब ग्लोबल करियर्स"
+   },
+   "licenceNo": "B-1290/PUN/PER/1000+/5/9333/2020",
+   "city": {
+    "en": "Jalandhar",
+    "hi": "जालंधर"
+   },
+   "state": {
+    "en": "Punjab",
+    "hi": "पंजाब"
+   },
+   "since": 2017,
+   "rating": 3.9,
+   "placements": 4380,
+   "status": "renewal",
+   "services": [
+    {
+     "en": "IELTS preparation",
+     "hi": "IELTS तैयारी"
+    },
+    {
+     "en": "Work permit filing",
+     "hi": "वर्क परमिट आवेदन"
+    },
+    {
+     "en": "Credential assessment",
+     "hi": "योग्यता मूल्यांकन"
+    }
+   ],
+   "countries": [
+    {
+     "en": "Canada",
+     "hi": "कनाडा"
+    },
+    {
+     "en": "Australia",
+     "hi": "ऑस्ट्रेलिया"
+    }
+   ],
+   "phone": "+91 181 2233 470"
+  },
+  {
+   "id": "A-06",
+   "name": {
+    "en": "Chennai Technical Manpower",
+    "hi": "चेन्नई टेक्निकल मैनपावर"
+   },
+   "licenceNo": "B-0603/TN/PER/1000+/5/7981/2015",
+   "city": {
+    "en": "Chennai",
+    "hi": "चेन्नई"
+   },
+   "state": {
+    "en": "Tamil Nadu",
+    "hi": "तमिलनाडु"
+   },
+   "since": 2010,
+   "rating": 4.4,
+   "placements": 11205,
+   "status": "active",
+   "services": [
+    {
+     "en": "Welder / fitter trade tests",
+     "hi": "वेल्डर / फिटर ट्रेड टेस्ट"
+    },
+    {
+     "en": "Insurance enrolment",
+     "hi": "बीमा नामांकन"
+    },
+    {
+     "en": "Grievance support",
+     "hi": "शिकायत सहायता"
+    }
+   ],
+   "countries": [
+    {
+     "en": "Qatar",
+     "hi": "क़तर"
+    },
+    {
+     "en": "UAE",
+     "hi": "यूएई"
+    },
+    {
+     "en": "Malaysia",
+     "hi": "मलेशिया"
+    }
+   ],
+   "phone": "+91 44 2841 6677"
+  },
+  {
+   "id": "A-07",
+   "name": {
+    "en": "Bharat Domestic Staffing",
+    "hi": "भारत डोमेस्टिक स्टाफिंग"
+   },
+   "licenceNo": "RA-IN/0257/UP/DOM/2021",
+   "city": {
+    "en": "Lucknow",
+    "hi": "लखनऊ"
+   },
+   "state": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   "since": 2019,
+   "rating": 4.1,
+   "placements": 3160,
+   "status": "active",
+   "services": [
+    {
+     "en": "Police verification",
+     "hi": "पुलिस सत्यापन"
+    },
+    {
+     "en": "Household staff training",
+     "hi": "घरेलू स्टाफ प्रशिक्षण"
+    },
+    {
+     "en": "Written contracts",
+     "hi": "लिखित अनुबंध"
+    }
+   ],
+   "countries": [
+    {
+     "en": "India",
+     "hi": "भारत"
+    }
+   ],
+   "phone": "+91 522 4066 190"
+  },
+  {
+   "id": "A-08",
+   "name": {
+    "en": "Eastern Health Placements",
+    "hi": "ईस्टर्न हेल्थ प्लेसमेंट्स"
+   },
+   "licenceNo": "RA-IN/0388/WB/HLT/2018",
+   "city": {
+    "en": "Kolkata",
+    "hi": "कोलकाता"
+   },
+   "state": {
+    "en": "West Bengal",
+    "hi": "पश्चिम बंगाल"
+   },
+   "since": 2013,
+   "rating": 4.2,
+   "placements": 6740,
+   "status": "active",
+   "services": [
+    {
+     "en": "Nursing council registration",
+     "hi": "नर्सिंग काउंसिल पंजीकरण"
+    },
+    {
+     "en": "Hospital interview drives",
+     "hi": "अस्पताल साक्षात्कार अभियान"
+    },
+    {
+     "en": "Relocation support",
+     "hi": "स्थानांतरण सहायता"
+    }
+   ],
+   "countries": [
+    {
+     "en": "India",
+     "hi": "भारत"
+    }
+   ],
+   "phone": "+91 33 4004 8812"
+  }
+ ],
+ "JOB_CENTERS": [
+  {
+   "id": "C-LKO-01",
+   "name": {
+    "en": "Regional Employment Exchange, Lucknow",
+    "hi": "क्षेत्रीय रोज़गार कार्यालय, लखनऊ"
+   },
+   "code": "UP/LKO/REX/01",
+   "city": {
+    "en": "Lucknow",
+    "hi": "लखनऊ"
+   },
+   "state": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   "address": {
+    "en": "Aliganj, near Sector H Market",
+    "hi": "अलीगंज, सेक्टर एच मार्केट के पास"
+   },
+   "phone": "+91 522 2325 660",
+   "timings": {
+    "en": "Mon–Sat, 10:00 – 17:00",
+    "hi": "सोम–शनि, 10:00 – 17:00"
+   },
+   "services": [
+    {
+     "en": "Candidate registration",
+     "hi": "उम्मीदवार पंजीकरण"
+    },
+    {
+     "en": "Career counselling",
+     "hi": "करियर परामर्श"
+    },
+    {
+     "en": "Job fairs",
+     "hi": "रोज़गार मेला"
+    }
+   ],
+   "openJobs": 148
+  },
+  {
+   "id": "C-JAI-02",
+   "name": {
+    "en": "District Employment Office, Jaipur",
+    "hi": "ज़िला रोज़गार कार्यालय, जयपुर"
+   },
+   "code": "RJ/JAI/DEO/02",
+   "city": {
+    "en": "Jaipur",
+    "hi": "जयपुर"
+   },
+   "state": {
+    "en": "Rajasthan",
+    "hi": "राजस्थान"
+   },
+   "address": {
+    "en": "Yojana Bhawan, Tilak Marg",
+    "hi": "योजना भवन, तिलक मार्ग"
+   },
+   "phone": "+91 141 2227 316",
+   "timings": {
+    "en": "Mon–Fri, 09:30 – 18:00",
+    "hi": "सोम–शुक्र, 09:30 – 18:00"
+   },
+   "services": [
+    {
+     "en": "Skill training referral",
+     "hi": "कौशल प्रशिक्षण संदर्भ"
+    },
+    {
+     "en": "Apprenticeship linkage",
+     "hi": "प्रशिक्षुता संबंध"
+    },
+    {
+     "en": "Employer registration",
+     "hi": "नियोक्ता पंजीकरण"
+    }
+   ],
+   "openJobs": 96
+  },
+  {
+   "id": "C-BPL-03",
+   "name": {
+    "en": "Model Career Centre, Bhopal",
+    "hi": "मॉडल करियर सेंटर, भोपाल"
+   },
+   "code": "MP/BPL/MCC/03",
+   "city": {
+    "en": "Bhopal",
+    "hi": "भोपाल"
+   },
+   "state": {
+    "en": "Madhya Pradesh",
+    "hi": "मध्य प्रदेश"
+   },
+   "address": {
+    "en": "Arera Hills, opposite Satpura Bhawan",
+    "hi": "अरेरा हिल्स, सतपुड़ा भवन के सामने"
+   },
+   "phone": "+91 755 2556 118",
+   "timings": {
+    "en": "Mon–Sat, 10:00 – 16:30",
+    "hi": "सोम–शनि, 10:00 – 16:30"
+   },
+   "services": [
+    {
+     "en": "NCS portal help desk",
+     "hi": "एनसीएस पोर्टल सहायता डेस्क"
+    },
+    {
+     "en": "Interview preparation",
+     "hi": "साक्षात्कार तैयारी"
+    },
+    {
+     "en": "Resume clinic",
+     "hi": "रिज़्यूमे क्लिनिक"
+    }
+   ],
+   "openJobs": 211
+  },
+  {
+   "id": "C-CBE-04",
+   "name": {
+    "en": "District Employment Exchange, Coimbatore",
+    "hi": "ज़िला रोज़गार कार्यालय, कोयंबटूर"
+   },
+   "code": "TN/CBE/DEE/04",
+   "city": {
+    "en": "Coimbatore",
+    "hi": "कोयंबटूर"
+   },
+   "state": {
+    "en": "Tamil Nadu",
+    "hi": "तमिलनाडु"
+   },
+   "address": {
+    "en": "Collectorate Campus, Trichy Road",
+    "hi": "कलेक्ट्रेट परिसर, त्रिची रोड"
+   },
+   "phone": "+91 422 2668 410",
+   "timings": {
+    "en": "Mon–Fri, 10:00 – 17:45",
+    "hi": "सोम–शुक्र, 10:00 – 17:45"
+   },
+   "services": [
+    {
+     "en": "ITI placement drive",
+     "hi": "आईटीआई प्लेसमेंट अभियान"
+    },
+    {
+     "en": "Seniority certificate",
+     "hi": "वरिष्ठता प्रमाणपत्र"
+    },
+    {
+     "en": "Self-employment guidance",
+     "hi": "स्वरोज़गार मार्गदर्शन"
+    }
+   ],
+   "openJobs": 132
+  },
+  {
+   "id": "C-PAT-05",
+   "name": {
+    "en": "Employment Exchange, Patna",
+    "hi": "रोज़गार कार्यालय, पटना"
+   },
+   "code": "BR/PAT/EEX/05",
+   "city": {
+    "en": "Patna",
+    "hi": "पटना"
+   },
+   "state": {
+    "en": "Bihar",
+    "hi": "बिहार"
+   },
+   "address": {
+    "en": "Bailey Road, near Income Tax Golambar",
+    "hi": "बेली रोड, इनकम टैक्स गोलंबर के पास"
+   },
+   "phone": "+91 612 2215 330",
+   "timings": {
+    "en": "Mon–Sat, 10:30 – 17:00",
+    "hi": "सोम–शनि, 10:30 – 17:00"
+   },
+   "services": [
+    {
+     "en": "Anganwadi recruitment desk",
+     "hi": "आंगनवाड़ी भर्ती डेस्क"
+    },
+    {
+     "en": "Merit list publication",
+     "hi": "मेरिट सूची प्रकाशन"
+    },
+    {
+     "en": "Grievance cell",
+     "hi": "शिकायत प्रकोष्ठ"
+    }
+   ],
+   "openJobs": 267
+  },
+  {
+   "id": "C-NSK-06",
+   "name": {
+    "en": "Zilla Kaushalya Vikas Kendra, Nashik",
+    "hi": "ज़िला कौशल्य विकास केंद्र, नाशिक"
+   },
+   "code": "MH/NSK/ZKV/06",
+   "city": {
+    "en": "Nashik",
+    "hi": "नाशिक"
+   },
+   "state": {
+    "en": "Maharashtra",
+    "hi": "महाराष्ट्र"
+   },
+   "address": {
+    "en": "Trimbak Road, near Divisional Office",
+    "hi": "त्र्यंबक रोड, संभागीय कार्यालय के पास"
+   },
+   "phone": "+91 253 2317 004",
+   "timings": {
+    "en": "Mon–Sat, 09:45 – 17:15",
+    "hi": "सोम–शनि, 09:45 – 17:15"
+   },
+   "services": [
+    {
+     "en": "TET candidate desk",
+     "hi": "टीईटी उम्मीदवार डेस्क"
+    },
+    {
+     "en": "Rozgar melava",
+     "hi": "रोज़गार मेळावा"
+    },
+    {
+     "en": "Document verification",
+     "hi": "दस्तावेज़ सत्यापन"
+    }
+   ],
+   "openJobs": 84
+  },
+  {
+   "id": "C-VNS-07",
+   "name": {
+    "en": "Regional Employment Office, Varanasi",
+    "hi": "क्षेत्रीय रोज़गार कार्यालय, वाराणसी"
+   },
+   "code": "UP/VNS/REO/07",
+   "city": {
+    "en": "Varanasi",
+    "hi": "वाराणसी"
+   },
+   "state": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   "address": {
+    "en": "Sigra, near Sampurnanand Stadium",
+    "hi": "सिगरा, संपूर्णानंद स्टेडियम के पास"
+   },
+   "phone": "+91 542 2368 117",
+   "timings": {
+    "en": "Mon–Fri, 10:00 – 17:00",
+    "hi": "सोम–शुक्र, 10:00 – 17:00"
+   },
+   "services": [
+    {
+     "en": "Higher education vacancies",
+     "hi": "उच्च शिक्षा रिक्तियाँ"
+    },
+    {
+     "en": "Pension-linked schemes",
+     "hi": "पेंशन-संबद्ध योजनाएँ"
+    },
+    {
+     "en": "Career library",
+     "hi": "करियर पुस्तकालय"
+    }
+   ],
+   "openJobs": 73
+  }
+ ],
+ "SEED_POSTS": [
+  {
+   "id": "P-01",
+   "employerId": "E-204",
+   "author": {
+    "en": "Sanjeevani Multispeciality",
+    "hi": "संजीवनी मल्टीस्पेशलिटी"
+   },
+   "handle": "@sanjeevani.hr",
+   "avatarTone": "from-rose-400 to-rose-600",
+   "verified": true,
+   "licenceId": "RA-IN/0388/WB/HLT/2018",
+   "createdAt": 1786518000000,
+   "kind": "image",
+   "imageTone": "from-rose-500 via-rose-400 to-orange-300",
+   "imageCaption": {
+    "en": "Walk-in drive poster",
+    "hi": "वॉक-इन ड्राइव पोस्टर"
+   },
+   "body": {
+    "en": "Mega walk-in drive this Saturday for ICU and ward nursing staff. Carry your original GNM/B.Sc. certificates and Aadhaar. Selected candidates receive the offer letter the same day.",
+    "hi": "इस शनिवार आईसीयू और वार्ड नर्सिंग स्टाफ के लिए मेगा वॉक-इन ड्राइव। अपने मूल जीएनएम/बी.एससी. प्रमाणपत्र और आधार साथ लाएँ। चयनित उम्मीदवारों को उसी दिन ऑफ़र लेटर मिलेगा।"
+   },
+   "sourceLang": null,
+   "details": {
+    "role": {
+     "en": "Staff Nurse – ICU",
+     "hi": "स्टाफ नर्स – आईसीयू"
+    },
+    "location": {
+     "en": "Jaipur, Rajasthan",
+     "hi": "जयपुर, राजस्थान"
+    },
+    "salary": {
+     "en": "₹28,000 – ₹34,000 / month",
+     "hi": "₹28,000 – ₹34,000 / माह"
+    },
+    "openings": 12,
+    "deadline": "2026-08-16",
+    "contact": "+91 141 4457 220"
+   }
+  },
+  {
+   "id": "P-02",
+   "employerId": "E-210",
+   "author": {
+    "en": "Tanvi Systems Pvt. Ltd.",
+    "hi": "तन्वी सिस्टम्स प्रा. लि."
+   },
+   "handle": "@tanvisystems",
+   "avatarTone": "from-indigo-400 to-indigo-600",
+   "verified": true,
+   "licenceId": null,
+   "createdAt": 1786507200000,
+   "kind": "text",
+   "body": {
+    "en": "<h3>We are hiring front-end engineers</h3><p>Our product team is expanding and we are looking for people who care about <b>craft</b> as much as delivery.</p><ul><li>React 19 and TypeScript across the stack</li><li>Design-system ownership, not ticket pushing</li><li>Hybrid — three days a week in Koramangala</li></ul><p>Send your portfolio along with the CV. We reply to every application within a week.</p>",
+    "hi": "<h3>हम फ्रंट-एंड इंजीनियर नियुक्त कर रहे हैं</h3><p>हमारी प्रोडक्ट टीम बढ़ रही है और हमें ऐसे लोग चाहिए जो डिलीवरी जितना ही <b>गुणवत्ता</b> की परवाह करें।</p><ul><li>पूरे स्टैक में रिएक्ट 19 और टाइपस्क्रिप्ट</li><li>डिज़ाइन-सिस्टम की ज़िम्मेदारी, केवल टिकट नहीं</li><li>हाइब्रिड — सप्ताह में तीन दिन कोरमंगला में</li></ul><p>सीवी के साथ अपना पोर्टफ़ोलियो भेजें। हम हर आवेदन का उत्तर एक सप्ताह में देते हैं।</p>"
+   },
+   "sourceLang": null,
+   "details": {
+    "role": {
+     "en": "React Front-end Developer",
+     "hi": "रिएक्ट फ्रंट-एंड डेवलपर"
+    },
+    "location": {
+     "en": "Bengaluru, Karnataka",
+     "hi": "बेंगलुरु, कर्नाटक"
+    },
+    "salary": {
+     "en": "₹12–18 LPA",
+     "hi": "₹12–18 एलपीए"
+    },
+    "openings": 3,
+    "deadline": "2026-09-05",
+    "contact": "jobs@tanvisystems.com"
+   }
+  },
+  {
+   "id": "P-03",
+   "employerId": "E-201",
+   "author": {
+    "en": "Saraswati Vidya Mandir",
+    "hi": "सरस्वती विद्या मंदिर"
+   },
+   "handle": "@svm.lucknow",
+   "avatarTone": "from-amber-400 to-amber-600",
+   "verified": true,
+   "licenceId": null,
+   "createdAt": 1786492800000,
+   "kind": "image",
+   "imageTone": "from-amber-400 via-yellow-300 to-emerald-300",
+   "imageCaption": {
+    "en": "Teacher recruitment notice",
+    "hi": "शिक्षक भर्ती सूचना"
+   },
+   "body": {
+    "en": "Applications are open for PGT Mathematics, TGT Science and one Music teacher for the 2026–27 session. Demo class will be held on campus.",
+    "hi": "सत्र 2026–27 के लिए पीजीटी गणित, टीजीटी विज्ञान और एक संगीत शिक्षक हेतु आवेदन आमंत्रित हैं। डेमो क्लास परिसर में होगी।"
+   },
+   "sourceLang": null,
+   "details": {
+    "role": {
+     "en": "PGT Mathematics Teacher",
+     "hi": "पीजीटी गणित शिक्षक"
+    },
+    "location": {
+     "en": "Lucknow, Uttar Pradesh",
+     "hi": "लखनऊ, उत्तर प्रदेश"
+    },
+    "salary": {
+     "en": "₹38,000 – ₹52,000 / month",
+     "hi": "₹38,000 – ₹52,000 / माह"
+    },
+    "openings": 4,
+    "deadline": "2026-08-24",
+    "contact": "+91 98390 44120"
+   }
+  },
+  {
+   "id": "P-04",
+   "employerId": "E-216",
+   "author": {
+    "en": "Sagar Overseas Manpower",
+    "hi": "सागर ओवरसीज़ मैनपावर"
+   },
+   "handle": "@sagar.overseas",
+   "avatarTone": "from-emerald-400 to-teal-600",
+   "verified": true,
+   "licenceId": "B-0918/DEL/PER/1000+/5/8842/2019",
+   "createdAt": 1786446000000,
+   "kind": "text",
+   "body": {
+    "en": "<h3>Gulf recruitment — construction foremen</h3><p>Client interview in Delhi on 21 August for a two-year Dubai contract.</p><ul><li>Free accommodation, transport and annual return ticket</li><li>Overtime as per UAE labour law</li></ul><p><b>No candidate pays any recruitment fee.</b> Our MEA licence number is printed on every offer letter — verify it in the app before you sign anything.</p>",
+    "hi": "<h3>खाड़ी भर्ती — निर्माण फोरमैन</h3><p>दो वर्षीय दुबई अनुबंध के लिए 21 अगस्त को दिल्ली में क्लाइंट साक्षात्कार।</p><ul><li>निःशुल्क आवास, परिवहन और वार्षिक वापसी टिकट</li><li>यूएई श्रम कानून के अनुसार ओवरटाइम</li></ul><p><b>किसी भी उम्मीदवार से कोई भर्ती शुल्क नहीं लिया जाता।</b> हमारा एमईए लाइसेंस नंबर हर ऑफ़र लेटर पर छपा होता है — हस्ताक्षर से पहले ऐप में इसे सत्यापित करें।</p>"
+   },
+   "sourceLang": null,
+   "details": {
+    "role": {
+     "en": "Construction Foreman",
+     "hi": "निर्माण फोरमैन"
+    },
+    "location": {
+     "en": "Dubai, United Arab Emirates",
+     "hi": "दुबई, संयुक्त अरब अमीरात"
+    },
+    "salary": {
+     "en": "AED 4,200 / month",
+     "hi": "AED 4,200 / माह"
+    },
+    "openings": 25,
+    "deadline": "2026-08-21",
+    "contact": "+91 11 4155 8080"
+   }
+  },
+  {
+   "id": "P-05",
+   "employerId": "E-213",
+   "author": {
+    "en": "QuickCart Express",
+    "hi": "क्विककार्ट एक्सप्रेस"
+   },
+   "handle": "@quickcart.jobs",
+   "avatarTone": "from-sky-400 to-blue-600",
+   "verified": true,
+   "licenceId": null,
+   "createdAt": 1786417200000,
+   "kind": "image",
+   "imageTone": "from-sky-500 via-cyan-400 to-emerald-300",
+   "imageCaption": {
+    "en": "Hiring poster – delivery partners",
+    "hi": "भर्ती पोस्टर – डिलीवरी पार्टनर"
+   },
+   "body": {
+    "en": "Join in the morning, start earning the same evening. Bring your two-wheeler, licence and Aadhaar to the Kukatpally hub between 10 am and 4 pm on any weekday.",
+    "hi": "सुबह जुड़ें, उसी शाम कमाई शुरू करें। किसी भी कार्यदिवस पर सुबह 10 से शाम 4 बजे के बीच अपना दोपहिया, लाइसेंस और आधार लेकर कुकटपल्ली हब आएँ।"
+   },
+   "sourceLang": null,
+   "details": {
+    "role": {
+     "en": "Delivery Partner",
+     "hi": "डिलीवरी पार्टनर"
+    },
+    "location": {
+     "en": "Hyderabad, Telangana",
+     "hi": "हैदराबाद, तेलंगाना"
+    },
+    "salary": {
+     "en": "₹1,100 / day",
+     "hi": "₹1,100 / दिन"
+    },
+    "openings": 60,
+    "deadline": "2026-08-31",
+    "contact": "+91 70320 11985"
+   }
+  },
+  {
+   "id": "P-06",
+   "employerId": "E-205",
+   "author": {
+    "en": "Government District Hospital",
+    "hi": "राजकीय ज़िला अस्पताल"
+   },
+   "handle": "@gdh.bhopal",
+   "avatarTone": "from-teal-400 to-cyan-700",
+   "verified": true,
+   "licenceId": null,
+   "createdAt": 1786356000000,
+   "kind": "text",
+   "body": {
+    "en": "<h3>Contractual ward attendant vacancies</h3><p>Twenty posts have been notified for the district hospital. Applications are accepted <b>only</b> through the Model Career Centre, Bhopal — no application is taken at the hospital gate and no fee is charged at any stage.</p><ol><li>Register at the centre with your Class 10 marksheet</li><li>Collect a token for the document check</li><li>Merit list is displayed on the notice board</li></ol>",
+    "hi": "<h3>संविदा वार्ड परिचारक रिक्तियाँ</h3><p>ज़िला अस्पताल के लिए बीस पद अधिसूचित किए गए हैं। आवेदन <b>केवल</b> मॉडल करियर सेंटर, भोपाल के माध्यम से स्वीकार किए जाते हैं — अस्पताल गेट पर कोई आवेदन नहीं लिया जाता और किसी भी चरण में कोई शुल्क नहीं लिया जाता।</p><ol><li>अपनी कक्षा 10 की अंकतालिका के साथ केंद्र पर पंजीकरण करें</li><li>दस्तावेज़ जाँच के लिए टोकन लें</li><li>मेरिट सूची सूचना पट्ट पर प्रदर्शित की जाती है</li></ol>"
+   },
+   "sourceLang": null,
+   "details": {
+    "role": {
+     "en": "Hospital Ward Attendant",
+     "hi": "अस्पताल वार्ड परिचारक"
+    },
+    "location": {
+     "en": "Bhopal, Madhya Pradesh",
+     "hi": "भोपाल, मध्य प्रदेश"
+    },
+    "salary": {
+     "en": "₹14,500 / month",
+     "hi": "₹14,500 / माह"
+    },
+    "openings": 20,
+    "deadline": "2026-09-02",
+    "contact": "+91 755 2556 118"
+   }
+  },
+  {
+   "id": "P-07",
+   "employerId": "E-202",
+   "author": {
+    "en": "Bharat Domestic Staffing",
+    "hi": "भारत डोमेस्टिक स्टाफिंग"
+   },
+   "handle": "@bharat.domestic",
+   "avatarTone": "from-fuchsia-400 to-purple-600",
+   "verified": true,
+   "licenceId": "RA-IN/0257/UP/DOM/2021",
+   "createdAt": 1786309200000,
+   "kind": "image",
+   "imageTone": "from-fuchsia-500 via-purple-400 to-indigo-300",
+   "imageCaption": {
+    "en": "Household staff openings",
+    "hi": "घरेलू स्टाफ रिक्तियाँ"
+   },
+   "body": {
+    "en": "Cooks, house help and elder-care attendants needed across Gurugram and South Delhi. Every placement comes with a written contract, police verification and a fixed weekly off.",
+    "hi": "गुरुग्राम और दक्षिण दिल्ली में रसोइया, घरेलू सहायक और वृद्ध-देखभाल परिचारक चाहिए। हर नियुक्ति के साथ लिखित अनुबंध, पुलिस सत्यापन और निश्चित साप्ताहिक अवकाश।"
+   },
+   "sourceLang": null,
+   "details": {
+    "role": {
+     "en": "Live-in House Help",
+     "hi": "रहने वाली घरेलू सहायिका"
+    },
+    "location": {
+     "en": "Gurugram, Haryana",
+     "hi": "गुरुग्राम, हरियाणा"
+    },
+    "salary": {
+     "en": "₹16,000 / month + stay",
+     "hi": "₹16,000 / माह + रहना"
+    },
+    "openings": 9,
+    "deadline": "2026-08-29",
+    "contact": "+91 99715 20388"
+   }
+  },
+  {
+   "id": "P-08",
+   "employerId": "E-215",
+   "author": {
+    "en": "Vishwa Engineering Works",
+    "hi": "विश्व इंजीनियरिंग वर्क्स"
+   },
+   "handle": "@vishwa.works",
+   "avatarTone": "from-orange-400 to-red-600",
+   "verified": false,
+   "licenceId": null,
+   "createdAt": 1786251600000,
+   "kind": "text",
+   "body": {
+    "en": "<p>ITI electricians required for our Coimbatore plant, two shifts. Wireman licence holders preferred. Apply through the district employment exchange — bring the ITI certificate and licence copy for the document check.</p>",
+    "hi": "<p>हमारे कोयंबटूर संयंत्र के लिए आईटीआई इलेक्ट्रीशियन आवश्यक, दो शिफ्ट। वायरमैन लाइसेंस धारकों को प्राथमिकता। ज़िला रोज़गार कार्यालय के माध्यम से आवेदन करें — दस्तावेज़ जाँच हेतु आईटीआई प्रमाणपत्र और लाइसेंस प्रति लाएँ।</p>"
+   },
+   "sourceLang": null,
+   "details": {
+    "role": {
+     "en": "Industrial Electrician",
+     "hi": "औद्योगिक इलेक्ट्रीशियन"
+    },
+    "location": {
+     "en": "Coimbatore, Tamil Nadu",
+     "hi": "कोयंबटूर, तमिलनाडु"
+    },
+    "salary": {
+     "en": "₹24,000 / month",
+     "hi": "₹24,000 / माह"
+    },
+    "openings": 10,
+    "deadline": "2026-09-12",
+    "contact": "+91 422 2668 410"
+   }
+  }
+ ],
+ "SLIDES": [
+  {
+   "id": "S-1",
+   "title": {
+    "en": "Work near your home",
+    "hi": "अपने घर के पास काम"
+   },
+   "subtitle": {
+    "en": "Teachers, maids, drivers and hospital staff within 25 km",
+    "hi": "25 किमी के भीतर शिक्षक, सहायक, ड्राइवर और अस्पताल स्टाफ"
+   },
+   "cta": {
+    "en": "Browse local jobs",
+    "hi": "स्थानीय नौकरियाँ देखें"
+   },
+   "tone": "from-brand-600 via-brand-500 to-emerald-400",
+   "action": {
+    "type": "jobs",
+    "scope": "local"
+   }
+  },
+  {
+   "id": "S-2",
+   "title": {
+    "en": "21,000+ government posts open",
+    "hi": "21,000+ सरकारी पद खुले"
+   },
+   "subtitle": {
+    "en": "SSC, Railways, IBPS and state notifications with last dates",
+    "hi": "एसएससी, रेलवे, आईबीपीएस और राज्य अधिसूचनाएँ, अंतिम तिथि सहित"
+   },
+   "cta": {
+    "en": "See notifications",
+    "hi": "अधिसूचनाएँ देखें"
+   },
+   "tone": "from-saffron-600 via-saffron-500 to-amber-400",
+   "action": {
+    "type": "service",
+    "service": "govt"
+   }
+  },
+  {
+   "id": "S-3",
+   "title": {
+    "en": "Check before you pay",
+    "hi": "भुगतान से पहले जाँचें"
+   },
+   "subtitle": {
+    "en": "Verify any employer, agency licence or offer letter in seconds",
+    "hi": "किसी भी नियोक्ता, एजेंसी लाइसेंस या ऑफ़र लेटर को क्षणों में सत्यापित करें"
+   },
+   "cta": {
+    "en": "Open verifier",
+    "hi": "सत्यापनकर्ता खोलें"
+   },
+   "tone": "from-slate-700 via-slate-600 to-brand-600",
+   "action": {
+    "type": "service",
+    "service": "verifier"
+   }
+  },
+  {
+   "id": "S-4",
+   "title": {
+    "en": "Is your CV good enough?",
+    "hi": "क्या आपका सीवी पर्याप्त है?"
+   },
+   "subtitle": {
+    "en": "Score your skills against live openings and see what is missing",
+    "hi": "अपने कौशल को मौजूदा रिक्तियों पर परखें और देखें क्या कमी है"
+   },
+   "cta": {
+    "en": "Run CV selection",
+    "hi": "सीवी चयन चलाएँ"
+   },
+   "tone": "from-indigo-600 via-violet-500 to-fuchsia-400",
+   "action": {
+    "type": "service",
+    "service": "cv"
+   }
+  },
+  {
+   "id": "S-5",
+   "title": {
+    "en": "Jobs abroad, done right",
+    "hi": "विदेश में नौकरी, सही तरीके से"
+   },
+   "subtitle": {
+    "en": "Only MEA-licensed Indian agents, listed with licence numbers",
+    "hi": "केवल एमईए-लाइसेंसधारी भारतीय एजेंट, लाइसेंस संख्या सहित सूचीबद्ध"
+   },
+   "cta": {
+    "en": "View licence holders",
+    "hi": "लाइसेंस धारक देखें"
+   },
+   "tone": "from-cyan-600 via-sky-500 to-blue-400",
+   "action": {
+    "type": "service",
+    "service": "licence"
+   }
+  }
+ ],
+ "VERIFIER_RECORDS": [
+  {
+   "id": "B-0918/DEL/PER/1000+/5/8842/2019",
+   "kind": "agency",
+   "name": {
+    "en": "Sagar Overseas Manpower",
+    "hi": "सागर ओवरसीज़ मैनपावर"
+   },
+   "status": "verified",
+   "detail": {
+    "en": "Registered recruiting agent based in New Delhi, Delhi. 12,840 recorded placements since 2011.",
+    "hi": "नई दिल्ली, दिल्ली स्थित पंजीकृत भर्ती एजेंट। 2011 से 12,840 दर्ज नियुक्तियाँ।"
+   },
+   "issued": "2011-04-01",
+   "validTill": "2027-03-31"
+  },
+  {
+   "id": "B-1132/KER/PER/1000+/5/9014/2016",
+   "kind": "agency",
+   "name": {
+    "en": "Kerala Care Recruiters",
+    "hi": "केरल केयर रिक्रूटर्स"
+   },
+   "status": "verified",
+   "detail": {
+    "en": "Registered recruiting agent based in Kochi, Kerala. 21,470 recorded placements since 2008.",
+    "hi": "कोच्चि, केरल स्थित पंजीकृत भर्ती एजेंट। 2008 से 21,470 दर्ज नियुक्तियाँ।"
+   },
+   "issued": "2008-04-01",
+   "validTill": "2027-03-31"
+  },
+  {
+   "id": "B-0774/TEL/PER/1000+/5/8120/2018",
+   "kind": "agency",
+   "name": {
+    "en": "Deccan Skilled Placements",
+    "hi": "दक्कन स्किल्ड प्लेसमेंट्स"
+   },
+   "status": "verified",
+   "detail": {
+    "en": "Registered recruiting agent based in Hyderabad, Telangana. 7,620 recorded placements since 2014.",
+    "hi": "हैदराबाद, तेलंगाना स्थित पंजीकृत भर्ती एजेंट। 2014 से 7,620 दर्ज नियुक्तियाँ।"
+   },
+   "issued": "2014-04-01",
+   "validTill": "2027-03-31"
+  },
+  {
+   "id": "B-0451/MAH/PER/1000+/5/7733/2013",
+   "kind": "agency",
+   "name": {
+    "en": "Mumbai Maritime & Industrial",
+    "hi": "मुंबई मैरिटाइम एंड इंडस्ट्रियल"
+   },
+   "status": "verified",
+   "detail": {
+    "en": "Registered recruiting agent based in Mumbai, Maharashtra. 18,930 recorded placements since 2005.",
+    "hi": "मुंबई, महाराष्ट्र स्थित पंजीकृत भर्ती एजेंट। 2005 से 18,930 दर्ज नियुक्तियाँ।"
+   },
+   "issued": "2005-04-01",
+   "validTill": "2027-03-31"
+  },
+  {
+   "id": "B-1290/PUN/PER/1000+/5/9333/2020",
+   "kind": "agency",
+   "name": {
+    "en": "Punjab Global Careers",
+    "hi": "पंजाब ग्लोबल करियर्स"
+   },
+   "status": "expired",
+   "detail": {
+    "en": "Registered recruiting agent based in Jalandhar, Punjab. 4,380 recorded placements since 2017.",
+    "hi": "जालंधर, पंजाब स्थित पंजीकृत भर्ती एजेंट। 2017 से 4,380 दर्ज नियुक्तियाँ।"
+   },
+   "issued": "2017-04-01",
+   "validTill": "2026-03-31"
+  },
+  {
+   "id": "B-0603/TN/PER/1000+/5/7981/2015",
+   "kind": "agency",
+   "name": {
+    "en": "Chennai Technical Manpower",
+    "hi": "चेन्नई टेक्निकल मैनपावर"
+   },
+   "status": "verified",
+   "detail": {
+    "en": "Registered recruiting agent based in Chennai, Tamil Nadu. 11,205 recorded placements since 2010.",
+    "hi": "चेन्नई, तमिलनाडु स्थित पंजीकृत भर्ती एजेंट। 2010 से 11,205 दर्ज नियुक्तियाँ।"
+   },
+   "issued": "2010-04-01",
+   "validTill": "2027-03-31"
+  },
+  {
+   "id": "RA-IN/0257/UP/DOM/2021",
+   "kind": "agency",
+   "name": {
+    "en": "Bharat Domestic Staffing",
+    "hi": "भारत डोमेस्टिक स्टाफिंग"
+   },
+   "status": "verified",
+   "detail": {
+    "en": "Registered recruiting agent based in Lucknow, Uttar Pradesh. 3,160 recorded placements since 2019.",
+    "hi": "लखनऊ, उत्तर प्रदेश स्थित पंजीकृत भर्ती एजेंट। 2019 से 3,160 दर्ज नियुक्तियाँ।"
+   },
+   "issued": "2019-04-01",
+   "validTill": "2027-03-31"
+  },
+  {
+   "id": "RA-IN/0388/WB/HLT/2018",
+   "kind": "agency",
+   "name": {
+    "en": "Eastern Health Placements",
+    "hi": "ईस्टर्न हेल्थ प्लेसमेंट्स"
+   },
+   "status": "verified",
+   "detail": {
+    "en": "Registered recruiting agent based in Kolkata, West Bengal. 6,740 recorded placements since 2013.",
+    "hi": "कोलकाता, पश्चिम बंगाल स्थित पंजीकृत भर्ती एजेंट। 2013 से 6,740 दर्ज नियुक्तियाँ।"
+   },
+   "issued": "2013-04-01",
+   "validTill": "2027-03-31"
+  },
+  {
+   "id": "E-210",
+   "kind": "employer",
+   "name": {
+    "en": "Tanvi Systems Pvt. Ltd.",
+    "hi": "तन्वी सिस्टम्स प्रा. लि."
+   },
+   "status": "verified",
+   "detail": {
+    "en": "GST and MCA records matched. Employer has posted 14 openings and completed 9 hires through the platform.",
+    "hi": "जीएसटी और एमसीए रिकॉर्ड मेल खाते हैं। नियोक्ता ने 14 रिक्तियाँ पोस्ट कीं और प्लेटफ़ॉर्म से 9 नियुक्तियाँ पूरी कीं।"
+   },
+   "issued": "2024-06-11",
+   "validTill": "2027-06-10"
+  },
+  {
+   "id": "J-1004",
+   "kind": "job",
+   "name": {
+    "en": "Staff Nurse – ICU, Jaipur",
+    "hi": "स्टाफ नर्स – आईसीयू, जयपुर"
+   },
+   "status": "verified",
+   "detail": {
+    "en": "Posting checked against the employer's registration and the Jaipur district employment office listing.",
+    "hi": "यह पोस्टिंग नियोक्ता के पंजीकरण और जयपुर ज़िला रोज़गार कार्यालय की सूची से जाँची गई है।"
+   },
+   "issued": "2026-08-11",
+   "validTill": "2026-09-16"
+  },
+  {
+   "id": "OFR/2026/44210",
+   "kind": "offer",
+   "name": {
+    "en": "Offer letter – Gulf Care Medical Group",
+    "hi": "ऑफ़र लेटर – गल्फ केयर मेडिकल ग्रुप"
+   },
+   "status": "verified",
+   "detail": {
+    "en": "Offer reference matches an eMigrate-cleared demand letter processed by a licensed agent. Salary and contract term match the notified terms.",
+    "hi": "यह ऑफ़र संदर्भ लाइसेंसधारी एजेंट द्वारा संसाधित ई-माइग्रेट क्लियर डिमांड लेटर से मेल खाता है। वेतन और अनुबंध अवधि अधिसूचित शर्तों से मेल खाते हैं।"
+   },
+   "issued": "2026-07-30",
+   "validTill": "2026-10-30"
+  },
+  {
+   "id": "RA-IN/9999/XX/FAKE/2024",
+   "kind": "agency",
+   "name": {
+    "en": "Unregistered intermediary",
+    "hi": "अपंजीकृत मध्यस्थ"
+   },
+   "status": "flagged",
+   "detail": {
+    "en": "This number does not appear in the register of recruiting agents. Multiple complaints of advance fee collection have been recorded against it. Do not transfer money.",
+    "hi": "यह संख्या भर्ती एजेंटों के रजिस्टर में नहीं है। इसके विरुद्ध अग्रिम शुल्क वसूली की कई शिकायतें दर्ज हैं। पैसा न भेजें।"
+   },
+   "issued": "—",
+   "validTill": "—"
+  }
+ ],
+ "SAMPLE_VERIFIER_IDS": [
+  "B-0918/DEL/PER/1000+/5/8842/2019",
+  "E-210",
+  "OFR/2026/44210",
+  "RA-IN/9999/XX/FAKE/2024"
+ ],
+ "COUNTRIES": [
+  {
+   "code": "IN",
+   "label": {
+    "en": "India",
+    "hi": "भारत"
+   },
+   "flag": "🇮🇳"
+  },
+  {
+   "code": "AE",
+   "label": {
+    "en": "United Arab Emirates",
+    "hi": "संयुक्त अरब अमीरात"
+   },
+   "flag": "🇦🇪"
+  },
+  {
+   "code": "SA",
+   "label": {
+    "en": "Saudi Arabia",
+    "hi": "सऊदी अरब"
+   },
+   "flag": "🇸🇦"
+  },
+  {
+   "code": "QA",
+   "label": {
+    "en": "Qatar",
+    "hi": "क़तर"
+   },
+   "flag": "🇶🇦"
+  },
+  {
+   "code": "GB",
+   "label": {
+    "en": "United Kingdom",
+    "hi": "यूनाइटेड किंगडम"
+   },
+   "flag": "🇬🇧"
+  },
+  {
+   "code": "SG",
+   "label": {
+    "en": "Singapore",
+    "hi": "सिंगापुर"
+   },
+   "flag": "🇸🇬"
+  },
+  {
+   "code": "CA",
+   "label": {
+    "en": "Canada",
+    "hi": "कनाडा"
+   },
+   "flag": "🇨🇦"
+  }
+ ],
+ "NEARBY_CATEGORIES": [
+  "teacher",
+  "maid",
+  "doctor",
+  "nurse",
+  "hospital",
+  "school",
+  "college",
+  "driver",
+  "security",
+  "cook",
+  "electrician",
+  "delivery"
+ ],
+ "CATEGORY_ICON": {
+  "teacher": "📚",
+  "maid": "🧹",
+  "doctor": "🩺",
+  "nurse": "💉",
+  "hospital": "🏥",
+  "school": "🏫",
+  "college": "🎓",
+  "driver": "🚗",
+  "security": "🛡️",
+  "it": "💻",
+  "sales": "🛍️",
+  "construction": "🧱",
+  "delivery": "📦",
+  "cook": "🍳",
+  "electrician": "🔌",
+  "govt": "🏛️"
+ },
+ "SEED_NOW": 1786525200000
+}
