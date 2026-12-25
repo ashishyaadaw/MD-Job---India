@@ -97,6 +97,10 @@ return [
 
     'admin' => [
         'idle_timeout_minutes' => (int) env('ADMIN_IDLE_TIMEOUT', 30),
+        // Used only by AdminAccountSeeder. Keep the real values in .env, never in code.
+        'seed_email' => env('ADMIN_SEED_EMAIL'),
+        'seed_password' => env('ADMIN_SEED_PASSWORD'),
+        'seed_name' => env('ADMIN_SEED_NAME', 'Administrator'),
     ],
 
     // Shows the "sample data" banner and labels while synthetic seed records are published.
