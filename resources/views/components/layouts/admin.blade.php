@@ -28,7 +28,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <meta name="robots" content="noindex, nofollow">
-    <title>{{ $title }} · MD Job Admin</title>
+    <title>{{ $title }} · MD Job India Admin</title>
     <link rel="icon" href="{{ asset('logo.svg') }}" type="image/svg+xml">
     <script>try{if(localStorage.getItem('mdjob-theme')==='dark'){document.documentElement.classList.add('dark')}}catch(e){}</script>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -39,7 +39,7 @@
         <aside class="fixed inset-y-0 left-0 z-40 w-64 -translate-x-full overflow-y-auto border-r surface p-3 transition lg:static lg:translate-x-0" x-bind:class="nav && '!translate-x-0'">
             <a href="{{ route('admin.dashboard') }}" class="mb-4 flex items-center gap-2 px-2 py-1">
                 <x-logo :size="28" />
-                <span class="text-[14px] font-extrabold">MD Job <span class="muted font-semibold">Admin</span></span>
+                <span class="text-[14px] font-extrabold">MD Job India <span class="muted font-semibold">Admin</span></span>
             </a>
             <nav class="space-y-0.5 text-[13px]">
                 @foreach ($nav as [$label, $route, $perm, $icon])

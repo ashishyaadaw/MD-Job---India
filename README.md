@@ -1,4 +1,4 @@
-# MD Job (एमडी जॉब)
+# MD Job India (एमडी जॉब इंडिया)
 
 A bilingual (English / हिन्दी) job marketplace for India, built as a single Laravel application. It is a rebuild of the earlier Next.js prototype. Laravel serves every page (Blade, Livewire and Alpine), owns the MySQL database, runs session authentication, and hosts the seeker and employer workflows and a separate `/admin` area.
 

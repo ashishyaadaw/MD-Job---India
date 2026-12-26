@@ -17,7 +17,7 @@ class Fast2SmsSenderTest extends TestCase
 
     private function sender(?string $key = 'test-key'): Fast2SmsSender
     {
-        return new Fast2SmsSender('https://www.fast2sms.com/dev/bulkV2', $key, 'ONEADS', '223720', 'MD Job');
+        return new Fast2SmsSender('https://www.fast2sms.com/dev/bulkV2', $key, 'ONEADS', '223720', 'MD Job India');
     }
 
     public function test_otp_is_sent_through_the_dlt_template(): void
@@ -38,7 +38,7 @@ class Fast2SmsSenderTest extends TestCase
                 && $request['message'] === '223720'
                 && $request['numbers'] === '9839012345'
                 && preg_match('/^\d{6}$/', $code) === 1
-                && str_ends_with($request['variables_values'], '|MD Job');
+                && str_ends_with($request['variables_values'], '|MD Job India');
         });
     }
 

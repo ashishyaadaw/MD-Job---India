@@ -47,7 +47,7 @@ return [
             'sender_id' => env('SMS_SENDER_ID'),
             'message_id' => env('SMS_MESSAGE_ID'),
             // Value for the template's second {#VAR#} (before "-ONE ADVERTISERS").
-            'second_var' => env('SMS_OTP_VAR2', 'MD Job'),
+            'second_var' => env('SMS_OTP_VAR2', 'MD Job India'),
         ],
     ],
 
