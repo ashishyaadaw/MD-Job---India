@@ -29,24 +29,69 @@ class PhoneOtpController extends Controller
 
     public function __construct(private readonly OtpService $otp, private readonly AuthMethods $methods) {}
 
+    /**
+     * Step 1 of sign-in: the mobile number. A registered number gets a code
+     * straight away; a new number is asked for a name first (step 2).
+     */
+    public function start(Request $request): RedirectResponse
+    {
+        $this->ensureAvailable();
+        $phone = $this->validatedPhone($request);
+
+        if (! User::where('phone', $phone)->exists()) {
+            $request->session()->put('signup_phone', $phone);
+
+            return redirect()->route('login.name');
+        }
+
+        $request->session()->forget(['signup_phone', 'otp_signup_name']);
+
+        return $this->sendCode($request, $phone, null);
+    }
+
+    /** Step 2 for a new number: the name for the new job-seeker account. */
+    public function showName(Request $request): View|RedirectResponse
+    {
+        $phone = $request->session()->get('signup_phone');
+        if (! $phone) {
+            return redirect()->route('login');
+        }
+
+        return view('auth.name', ['maskedPhone' => self::mask($phone)]);
+    }
+
+    public function submitName(Request $request): RedirectResponse
+    {
+        $this->ensureAvailable();
+        $phone = $request->session()->get('signup_phone');
+        if (! $phone) {
+            return redirect()->route('login');
+        }
+        $data = $request->validate([
+            'name' => ['required', 'string', 'min:2', 'max:120', 'not_regex:/[<>]/'],
+        ], [], ['name' => __('ui.yourName')]);
+
+        return $this->sendCode($request, $phone, trim($data['name']), errorField: 'name');
+    }
+
+    /**
+     * Sends a code directly (also used by "Resend"). An optional name marks
+     * the request as a quick sign-up.
+     */
     public function send(Request $request): RedirectResponse
     {
-        if (! $this->methods->phoneOtp()) {
-            throw ValidationException::withMessages(['phone' => __('auth.otp_unavailable', [
-                'alternative' => $this->methods->emailPassword() ? __('auth.otp_unavailable_alt') : __('auth.otp_unavailable_none'),
-            ])]);
-        }
-
+        $this->ensureAvailable();
         $quick = $request->input('mode') === 'quick';
         $request->validate([
-            'phone' => ['required', 'string', 'max:20'],
             'name' => [$quick ? 'required' : 'nullable', 'string', 'min:2', 'max:120', 'not_regex:/[<>]/'],
         ], [], ['name' => __('ui.yourName')]);
-        $phone = PhoneNumber::normalize($request->input('phone'));
-        if (! $phone) {
-            throw ValidationException::withMessages(['phone' => __('auth.phone_invalid')]);
-        }
+        $phone = $this->validatedPhone($request);
 
+        return $this->sendCode($request, $phone, $quick ? trim((string) $request->input('name')) : null);
+    }
+
+    private function sendCode(Request $request, string $phone, ?string $name, string $errorField = 'phone'): RedirectResponse
+    {
         $result = $this->otp->send($phone, $request->ip());
         if (! $result['ok']) {
             $message = match ($result['error']) {
@@ -56,20 +101,49 @@ class PhoneOtpController extends Controller
             };
             // A cooldown means a valid code is already out: let the user enter it.
             if ($result['error'] === 'cooldown' && $request->session()->get('otp_phone') === $phone) {
+                if ($name !== null) {
+                    $request->session()->put('otp_signup_name', $name);
+                }
+
                 return redirect()->route('login.otp.verify')->withErrors(['code' => $message]);
             }
-            throw ValidationException::withMessages(['phone' => $message]);
+            throw ValidationException::withMessages([$errorField => $message]);
         }
 
         $request->session()->put('otp_phone', $phone);
-        if ($quick) {
-            $request->session()->put('otp_signup_name', trim((string) $request->input('name')));
+        if ($name !== null) {
+            $request->session()->put('otp_signup_name', $name);
         } elseif ($request->session()->get('otp_phone_prev') !== $phone) {
             $request->session()->forget('otp_signup_name');
         }
         $request->session()->put('otp_phone_prev', $phone);
 
         return redirect()->route('login.otp.verify')->with('status', __('auth.code_sent'));
+    }
+
+    private function ensureAvailable(): void
+    {
+        if (! $this->methods->phoneOtp()) {
+            throw ValidationException::withMessages(['phone' => __('auth.otp_unavailable', [
+                'alternative' => $this->methods->emailPassword() ? __('auth.otp_unavailable_alt') : __('auth.otp_unavailable_none'),
+            ])]);
+        }
+    }
+
+    private function validatedPhone(Request $request): string
+    {
+        $request->validate(['phone' => ['required', 'string', 'max:20']]);
+        $phone = PhoneNumber::normalize($request->input('phone'));
+        if (! $phone) {
+            throw ValidationException::withMessages(['phone' => __('auth.phone_invalid')]);
+        }
+
+        return $phone;
+    }
+
+    private static function mask(string $phone): string
+    {
+        return substr($phone, 0, 3).str_repeat('•', max(0, strlen($phone) - 7)).substr($phone, -4);
     }
 
     public function showVerify(Request $request): View|RedirectResponse
@@ -80,7 +154,7 @@ class PhoneOtpController extends Controller
         }
 
         return view('auth.otp', [
-            'maskedPhone' => substr($phone, 0, 3).str_repeat('•', max(0, strlen($phone) - 7)).substr($phone, -4),
+            'maskedPhone' => self::mask($phone),
             'cooldown' => $this->otp->cooldownRemaining($phone),
             'signupName' => $request->session()->get('otp_signup_name'),
         ]);
@@ -99,7 +173,7 @@ class PhoneOtpController extends Controller
             throw ValidationException::withMessages(['code' => __('auth.otp_'.$result['error'])]);
         }
         $signupName = $request->session()->pull('otp_signup_name');
-        $request->session()->forget(['otp_phone', 'otp_phone_prev']);
+        $request->session()->forget(['otp_phone', 'otp_phone_prev', 'signup_phone']);
 
         $user = User::where('phone', $phone)->first();
 

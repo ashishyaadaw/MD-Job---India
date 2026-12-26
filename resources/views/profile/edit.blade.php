@@ -23,10 +23,21 @@
                     <x-field :label="__('portal.qualification')" name="qualification"><input id="qualification" name="qualification" value="{{ old('qualification', $p?->qualification) }}" maxlength="160" class="input"></x-field>
                     <x-field :label="__('portal.about')" name="about"><textarea id="about" name="about" rows="3" maxlength="2000" class="input">{{ old('about', $p?->about) }}</textarea></x-field>
                 @endif
-                <div class="muted text-[12px]">
-                    @if ($user->phone)<p>{{ __('ui.mobileNumber') }}: {{ $user->maskedPhone() }} @if ($user->phone_verified_at) ✓ @endif</p>@endif
-                    @if ($user->email)<p>{{ __('auth.email') }}: {{ $user->email }} @if ($user->email_verified_at) ✓ @endif</p>@endif
-                </div>
+                <x-field :label="__('auth.email').($user->phone ? ' ('.__('auth.optional').')' : '')" name="email">
+                    <input id="email" name="email" type="email" autocomplete="email" value="{{ old('email', $user->email) }}" maxlength="191" @unless ($user->phone) required @endunless class="input" placeholder="name@example.com">
+                </x-field>
+                <p class="muted -mt-2 text-[12px]">
+                    @if ($user->email && ! $user->email_verified_at)
+                        {{ __('auth.email_unverified') }}
+                    @elseif ($user->email)
+                        {{ __('auth.email_verified_badge') }} ✓
+                    @else
+                        {{ __('auth.email_add_hint') }}
+                    @endif
+                </p>
+                @if ($user->phone)
+                    <p class="muted text-[12px]">{{ __('ui.mobileNumber') }}: {{ $user->maskedPhone() }} @if ($user->phone_verified_at) ✓ @endif</p>
+                @endif
                 <x-button type="submit">{{ __('portal.save') }}</x-button>
             </form>
 

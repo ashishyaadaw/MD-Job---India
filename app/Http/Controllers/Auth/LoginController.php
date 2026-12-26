@@ -15,20 +15,16 @@ class LoginController extends Controller
     {
         $phone = $methods->phoneOtp();
         $password = $methods->passwordLogin();
-        $tabs = array_keys(array_filter(['quick' => $phone, 'otp' => $phone, 'password' => $password]));
-        // Quick start (name + mobile) is the first option; ?method= picks another.
-        $requested = match ($request->query('method')) {
-            'email', 'password' => 'password',
-            'otp', 'phone' => 'otp',
-            default => 'quick',
-        };
+        // Phone first; "Already have an account? Log in" opens the password form.
+        $mode = ($request->query('method') === 'password' || $request->query('method') === 'email' || ! $phone) && $password
+            ? 'password'
+            : ($phone ? 'phone' : null);
 
         return view('auth.login', [
+            'mode' => $mode,
             'phoneEnabled' => $phone,
             'emailEnabled' => $methods->emailPassword(),
             'passwordEnabled' => $password,
-            'tabs' => $tabs,
-            'tab' => in_array($requested, $tabs, true) ? $requested : ($tabs[0] ?? null),
             'reason' => $request->session()->get('auth_reason'),
         ]);
     }

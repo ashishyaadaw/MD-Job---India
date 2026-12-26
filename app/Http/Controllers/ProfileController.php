@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\CvDocument;
 use App\Services\AccountService;
 use App\Services\Audit;
+use App\Services\AuthMethods;
 use App\Services\CvStorage;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
@@ -73,8 +74,15 @@ class ProfileController extends Controller
     public function update(Request $request): RedirectResponse
     {
         $user = $request->user();
+        // A form without the email field leaves the email untouched.
+        $hasEmail = $request->has('email');
+        if ($hasEmail) {
+            $request->merge(['email' => ($e = trim((string) $request->input('email'))) === '' ? null : mb_strtolower($e)]);
+        }
         $data = $request->validate([
             'name' => ['required', 'string', 'max:120'],
+            // Optional for phone accounts; an email-only account must keep one.
+            'email' => [$hasEmail ? ($user->phone ? 'nullable' : 'required') : 'exclude', 'string', 'email:rfc', 'max:191', Rule::unique('users', 'email')->ignore($user->id)],
             'locale' => ['required', Rule::in(['en', 'hi'])],
             'headline' => ['nullable', 'string', 'max:160'],
             'city' => ['nullable', 'string', 'max:80'],
@@ -83,14 +91,29 @@ class ProfileController extends Controller
             'about' => ['nullable', 'string', 'max:2000'],
         ]);
 
-        $user->fill(['name' => $data['name'], 'locale' => $data['locale']])->save();
+        $user->fill(['name' => $data['name'], 'locale' => $data['locale']]);
+        $emailChanged = $hasEmail && $data['email'] !== $user->email;
+        if ($emailChanged) {
+            // A new address is unproven until its owner clicks the link.
+            $user->forceFill(['email' => $data['email'], 'email_verified_at' => null]);
+        }
+        $user->save();
         $request->session()->put('locale', $data['locale']);
+
+        if ($emailChanged) {
+            Audit::log('account.email_changed', $user, ['email' => $data['email'] ? 'set' : 'removed'], $user->id);
+            if ($data['email'] && app(AuthMethods::class)->mailConfigured()) {
+                $user->sendEmailVerificationNotification();
+            }
+        }
 
         if ($user->isSeeker()) {
             $user->seekerProfile()->updateOrCreate([], collect($data)->only(['headline', 'city', 'qualification', 'experience_years', 'about'])->all());
         }
 
-        return redirect()->route('profile.edit')->with('status', __('portal.profileSaved'));
+        return redirect()->route('profile.edit')->with('status', $emailChanged && $data['email']
+            ? __('auth.email_updated_verify', ['email' => $data['email']])
+            : __('portal.profileSaved'));
     }
 
     /**

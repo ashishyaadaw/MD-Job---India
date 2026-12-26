@@ -3,22 +3,109 @@
 namespace Tests\Feature;
 
 use App\Models\User;
+use Illuminate\Auth\Notifications\VerifyEmail;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Notification;
 use Tests\TestCase;
 
 class SignInOptionsTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_login_page_offers_quick_start_otp_and_password(): void
+    public function test_login_starts_with_the_phone_and_offers_password_login_below(): void
     {
         $this->get(route('login'))->assertOk()
-            ->assertSee(__('auth.tab_quick'))
-            ->assertSee(__('auth.tab_otp'))
-            ->assertSee(__('auth.tab_password'))
-            ->assertSee('name="mode" value="quick"', false)
-            ->assertSee(__('auth.phone_or_email'));
+            ->assertSee(route('login.phone'), false)
+            ->assertSee(__('auth.have_account_login'))
+            ->assertDontSee('name="password"', false);
+
+        $this->get(route('login', ['method' => 'password']))->assertOk()
+            ->assertSee(__('auth.phone_or_email'))
+            ->assertSee('name="password"', false)
+            ->assertSee(__('auth.login_with_otp'));
+    }
+
+    public function test_a_registered_number_gets_a_code_straight_away(): void
+    {
+        $this->seedReference();
+        $user = $this->seeker();
+        $user->forceFill(['phone' => '+919839012345', 'phone_verified_at' => now()])->save();
+
+        $this->post(route('login.phone'), ['phone' => '98390 12345'])->assertRedirect(route('login.otp.verify'));
+        $this->assertCount(1, $this->sms->sent);
+        $this->post(route('login.otp.check'), ['code' => $this->sms->lastCode()])->assertRedirect(route('home'));
+        $this->assertAuthenticatedAs($user);
+    }
+
+    public function test_a_new_number_is_asked_for_a_name_then_verified_and_signed_in(): void
+    {
+        $this->post(route('login.phone'), ['phone' => '9839012345'])->assertRedirect(route('login.name'));
+        $this->assertSame([], $this->sms->sent, 'No code before the name is given.');
+        $this->get(route('login.name'))->assertOk()->assertSee('+91');
+
+        $this->post(route('login.name.store'), ['name' => ''])->assertSessionHasErrors('name');
+        $this->post(route('login.name.store'), ['name' => 'Sunita Devi'])->assertRedirect(route('login.otp.verify'));
+        $this->get(route('login.otp.verify'))->assertSee('Sunita Devi');
+        $this->assertSame(0, User::count());
+
+        $this->post(route('login.otp.check'), ['code' => $this->sms->lastCode()])->assertRedirect(route('home'));
+        $user = User::firstOrFail();
+        $this->assertAuthenticatedAs($user);
+        $this->assertSame('Sunita Devi', $user->name);
+        $this->assertSame(User::SEEKER, $user->account_type);
+        $this->assertNull($user->email, 'No placeholder email is invented.');
+        $this->assertNull($user->password);
+    }
+
+    public function test_the_name_step_needs_the_phone_step_first(): void
+    {
+        $this->get(route('login.name'))->assertRedirect(route('login'));
+        $this->post(route('login.name.store'), ['name' => 'X Y'])->assertRedirect(route('login'));
+        $this->assertSame([], $this->sms->sent);
+    }
+
+    public function test_phone_lookups_are_rate_limited_per_ip(): void
+    {
+        for ($i = 0; $i < 6; $i++) {
+            $this->post(route('login.phone'), ['phone' => '98390000'.str_pad((string) $i, 2, '0', STR_PAD_LEFT)]);
+        }
+        $this->post(route('login.phone'), ['phone' => '9839000099'])->assertStatus(429);
+    }
+
+    public function test_user_can_add_change_and_remove_their_email(): void
+    {
+        Notification::fake();
+        $this->post(route('login.phone'), ['phone' => '9839012345']);
+        $this->post(route('login.name.store'), ['name' => 'Sunita Devi']);
+        $this->post(route('login.otp.check'), ['code' => $this->sms->lastCode()]);
+        $user = User::firstOrFail();
+
+        $this->get(route('profile.edit'))->assertOk()->assertSee(__('auth.email_add_hint'));
+        $this->put(route('profile.update'), ['name' => 'Sunita Devi', 'locale' => 'en', 'email' => ' Sunita@Example.com '])
+            ->assertRedirect(route('profile.edit'))
+            ->assertSessionHas('status', __('auth.email_updated_verify', ['email' => 'sunita@example.com']));
+        $user->refresh();
+        $this->assertSame('sunita@example.com', $user->email);
+        $this->assertNull($user->email_verified_at);
+        Notification::assertSentTo($user, VerifyEmail::class);
+
+        // Taken addresses are refused.
+        $this->seedReference();
+        $this->seeker(['email' => 'taken@example.com']);
+        $this->put(route('profile.update'), ['name' => 'Sunita Devi', 'locale' => 'en', 'email' => 'taken@example.com'])->assertSessionHasErrors('email');
+
+        // A phone account may remove its email.
+        $this->put(route('profile.update'), ['name' => 'Sunita Devi', 'locale' => 'en', 'email' => ''])->assertSessionHasNoErrors();
+        $this->assertNull($user->fresh()->email);
+    }
+
+    public function test_an_email_only_account_must_keep_an_email(): void
+    {
+        $this->seedReference();
+        $user = $this->seeker(['email' => 'only@example.com', 'phone' => null]);
+        $this->actingAs($user)->put(route('profile.update'), ['name' => 'X', 'locale' => 'en', 'email' => ''])->assertSessionHasErrors('email');
+        $this->assertSame('only@example.com', $user->fresh()->email);
     }
 
     public function test_quick_start_with_name_and_phone_creates_a_seeker_after_otp(): void

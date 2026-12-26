@@ -44,11 +44,11 @@ On XAMPP the bundled MariaDB often listens on **3307**, so set `DB_PORT=3307`.
 
 ### Signing in locally
 
-The login page has three options:
+Sign-in is phone first:
 
-1. **New? Quick start** (the default): name and mobile number, then an SMS code. A new number becomes a job-seeker account right away, with no onboarding step. An existing number just signs in; quick start never changes its name or role.
-2. **OTP sign-in**: mobile number and code. A new number is sent to onboarding to choose seeker or employer.
-3. **Password**: mobile number *or* email, plus a password. Phone users set a password under Account settings → “Set a password” once they have signed in by OTP. Failures show one generic message. Attempts are rate-limited per account (any spelling of the number counts as the same account) and per IP.
+1. **Mobile number.** A registered number is sent an SMS code straight away. A new number is asked for a **name**, then sent a code. Once the code is verified, a job-seeker account is created and signed in, with no onboarding step. Because this step tells the visitor whether a number is registered, lookups are limited to 6 a minute and 30 an hour per IP.
+2. **"Already have an account? Log in"** opens the password form: mobile number *or* email, plus a password. Failures show one generic message. Attempts are rate-limited per account (any spelling of the number counts as the same account) and per IP.
+3. **Account settings:** add, change or remove an email (a new email must be verified by link; an email-only account must keep one), **set a first password**, or **change the password** (needs the current one). Phone accounts are not given a placeholder email.
 
 - **Phone OTP.** Set `SMS_DRIVER=dev_outbox`. Codes go to `storage/app/private/dev-sms/outbox.log`; read them with `php artisan sms:outbox`. This driver refuses to work outside `local` and `testing`. There is **no universal or test code**.
 - **Email + password.** With `MAIL_MAILER=log`, the verification and reset links are written to `storage/logs/laravel.log`. Outside local and testing, email sign-in turns itself off unless a real mailer is configured.

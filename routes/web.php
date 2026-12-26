@@ -56,6 +56,9 @@ Route::get('/health/ready', HealthController::class)->name('health.ready');
 */
 Route::middleware('guest')->group(function () {
     Route::get('/login', [LoginController::class, 'show'])->name('login');
+    Route::post('/login/phone', [PhoneOtpController::class, 'start'])->middleware(['throttle:phone-lookup', 'throttle:otp-send'])->name('login.phone');
+    Route::get('/login/name', [PhoneOtpController::class, 'showName'])->name('login.name');
+    Route::post('/login/name', [PhoneOtpController::class, 'submitName'])->middleware('throttle:otp-send')->name('login.name.store');
     Route::post('/login/otp/send', [PhoneOtpController::class, 'send'])->middleware('throttle:otp-send')->name('login.otp.send');
     Route::get('/login/otp', [PhoneOtpController::class, 'showVerify'])->name('login.otp.verify');
     Route::post('/login/otp/verify', [PhoneOtpController::class, 'verify'])->middleware('throttle:otp-verify')->name('login.otp.check');

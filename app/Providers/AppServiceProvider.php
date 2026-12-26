@@ -103,8 +103,14 @@ class AppServiceProvider extends ServiceProvider
 
     private function rateLimiters(): void
     {
+        // The phone-first step tells the user whether a number is registered:
+        // cap lookups per IP so numbers cannot be checked in bulk.
+        RateLimiter::for('phone-lookup', fn (Request $request) => [
+            Limit::perMinute(6)->by('phone-lookup-min:'.$request->ip()),
+            Limit::perHour(30)->by('phone-lookup-hour:'.$request->ip()),
+        ]);
         RateLimiter::for('otp-send', fn (Request $request) => [
-            Limit::perMinutes(10, 3)->by('otp-send-phone:'.sha1((string) $request->input('phone'))),
+            Limit::perMinutes(10, 3)->by('otp-send-phone:'.sha1((string) (PhoneNumber::normalize((string) $request->input('phone')) ?? $request->session()->get('signup_phone') ?? $request->input('phone')))),
             Limit::perHour(10)->by('otp-send-ip:'.$request->ip()),
         ]);
         RateLimiter::for('otp-verify', fn (Request $request) => [
