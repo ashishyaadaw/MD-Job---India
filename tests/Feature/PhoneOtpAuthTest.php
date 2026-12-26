@@ -88,14 +88,28 @@ class PhoneOtpAuthTest extends TestCase
         $this->assertCount(0, $this->sms->sent);
     }
 
-    public function test_staff_cannot_use_public_phone_login(): void
+    public function test_staff_can_use_public_phone_login_and_land_in_admin(): void
     {
         $this->seedReference();
         $staff = $this->staff();
         $staff->forceFill(['phone' => '+919839012345', 'phone_verified_at' => now()])->save();
 
+        $this->post(route('login.phone'), ['phone' => '9839012345'])->assertRedirect(route('login.otp.verify'));
+        $this->post(route('login.otp.check'), ['code' => $this->sms->lastCode()])->assertRedirect(route('admin.dashboard'));
+        $this->assertAuthenticatedAs($staff);
+        $this->get(route('admin.dashboard'))->assertOk();
+    }
+
+    public function test_roleless_staff_cannot_sign_in_by_code(): void
+    {
+        $this->seedReference();
+        $staff = $this->staff();
+        $staff->roles()->detach();
+        $staff->forceFill(['phone' => '+919839012345', 'phone_verified_at' => now()])->save();
+
         $this->post(route('login.otp.send'), ['phone' => '9839012345']);
-        $this->post(route('login.otp.check'), ['code' => $this->sms->lastCode()])->assertRedirect(route('login'));
+        $this->post(route('login.otp.check'), ['code' => $this->sms->lastCode()])
+            ->assertRedirect(route('login'))->assertSessionHasErrors('phone');
         $this->assertGuest();
     }
 

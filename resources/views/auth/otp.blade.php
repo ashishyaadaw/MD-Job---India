@@ -4,7 +4,7 @@
             <h1 class="text-[18px] font-extrabold">{{ __('auth.enter_code') }}</h1>
             <p class="muted mt-1 text-[13px]">{{ __('auth.code_sent_to', ['phone' => $maskedPhone]) }}</p>
             @if ($signupName)
-                <p class="mt-2 text-[12.5px]">{{ __('auth.quick_otp_note', ['name' => $signupName]) }}</p>
+                <p class="mt-2 text-[12.5px]">{{ __($signupRole === 'employer' ? 'auth.employer_otp_note' : 'auth.quick_otp_note', ['name' => $signupName]) }}</p>
             @endif
 
             <form method="POST" action="{{ route('login.otp.check') }}" class="mt-4 space-y-4">

@@ -5,6 +5,7 @@ namespace App\Console\Commands;
 use App\Models\Role;
 use App\Models\User;
 use App\Services\Audit;
+use App\Services\PhoneNumber;
 use Database\Seeders\RolesAndPermissionsSeeder;
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\DB;
@@ -13,13 +14,16 @@ use Illuminate\Support\Str;
 
 /**
  * Creates a super-admin staff account. There are no default credentials:
- * the operator supplies the email; the password is either typed (hidden) or
- * generated and printed once. The account must change it at first sign-in.
+ * the operator supplies the email and/or mobile number; the password is
+ * either typed (hidden) or generated and printed once. The account must
+ * change it at first sign-in. With a mobile number the admin can also sign
+ * in with an SMS code.
  */
 class CreateAdmin extends Command
 {
     protected $signature = 'mdjob:create-admin
         {email? : Work email of the administrator}
+        {--phone= : Mobile number for SMS code sign-in (e.g. 9876543210 or +919876543210)}
         {--name= : Display name}
         {--generate : Generate a random temporary password instead of prompting}';
 
@@ -27,11 +31,24 @@ class CreateAdmin extends Command
 
     public function handle(): int
     {
-        $email = mb_strtolower(trim((string) ($this->argument('email') ?? $this->ask('Admin email'))));
+        $phoneRaw = trim((string) $this->option('phone'));
+        $phone = $phoneRaw === '' ? null : PhoneNumber::normalize($phoneRaw);
+        if ($phoneRaw !== '' && ! $phone) {
+            $this->error('The mobile number is not valid.');
+
+            return self::FAILURE;
+        }
+        $emailArg = $this->argument('email');
+        if ($emailArg === null && $phone === null) {
+            $emailArg = $this->ask('Admin email');
+        }
+        $email = mb_strtolower(trim((string) $emailArg));
+        $email = $email === '' ? null : $email;
         $name = (string) ($this->option('name') ?? ($this->input->isInteractive() ? $this->ask('Display name', 'Administrator') : 'Administrator'));
 
-        $v = Validator::make(['email' => $email, 'name' => $name], [
-            'email' => ['required', 'email:rfc', 'max:191', 'unique:users,email'],
+        $v = Validator::make(['email' => $email, 'phone' => $phone, 'name' => $name], [
+            'email' => ['nullable', 'required_without:phone', 'email:rfc', 'max:191', 'unique:users,email'],
+            'phone' => ['nullable', 'unique:users,phone'],
             'name' => ['required', 'string', 'max:120'],
         ]);
         if ($v->fails()) {
@@ -59,11 +76,12 @@ class CreateAdmin extends Command
         $this->callSilently('db:seed', ['--class' => RolesAndPermissionsSeeder::class, '--force' => true]);
         $role = Role::where('name', Role::SUPER_ADMIN)->firstOrFail();
 
-        $user = DB::transaction(function () use ($email, $name, $password, $role) {
+        $user = DB::transaction(function () use ($email, $phone, $name, $password, $role) {
             $user = new User(['name' => $name, 'locale' => 'en']);
             $user->forceFill([
                 'email' => $email,
-                'email_verified_at' => now(),
+                'email_verified_at' => $email ? now() : null,
+                'phone' => $phone,
                 'password' => $password,
                 'account_type' => User::STAFF,
                 'status' => 'active',
@@ -75,7 +93,7 @@ class CreateAdmin extends Command
             return $user;
         });
 
-        $this->info("Super-admin #{$user->id} created for {$email}.");
+        $this->info("Super-admin #{$user->id} created for ".implode(' / ', array_filter([$email, $phone])).'.');
         if ($generated) {
             $this->warn('Temporary password (shown once, not stored in plain text):');
             $this->line('  '.$password);

@@ -129,10 +129,15 @@ class AppServiceProvider extends ServiceProvider
                 Limit::perHour(30)->by('login-id:'.sha1($id === '' ? 'ip:'.$request->ip() : $id)),
             ];
         });
-        RateLimiter::for('admin-login', fn (Request $request) => [
-            Limit::perMinute(5)->by('admin-login:'.sha1(mb_strtolower((string) $request->input('email')).'|'.$request->ip())),
-            Limit::perHour(30)->by('admin-login-ip:'.$request->ip()),
-        ]);
+        RateLimiter::for('admin-login', function (Request $request) {
+            $raw = trim((string) ($request->input('login') ?? $request->input('email') ?? $request->input('phone')));
+            $id = str_contains($raw, '@') ? mb_strtolower($raw) : (PhoneNumber::normalize($raw) ?? $raw);
+
+            return [
+                Limit::perMinute(5)->by('admin-login:'.sha1($id.'|'.$request->ip())),
+                Limit::perHour(30)->by('admin-login-ip:'.$request->ip()),
+            ];
+        });
         RateLimiter::for('password-reset', fn (Request $request) => Limit::perHour(5)->by('pwreset:'.$request->ip()));
         RateLimiter::for('search', fn (Request $request) => Limit::perMinute(90)->by('search:'.($request->user()?->id ?: $request->ip())));
         RateLimiter::for('verifier', fn (Request $request) => Limit::perMinute(20)->by('verifier:'.($request->user()?->id ?: $request->ip())));

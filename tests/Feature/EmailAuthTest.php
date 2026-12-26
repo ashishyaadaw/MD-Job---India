@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use App\Models\User;
 use Illuminate\Auth\Notifications\VerifyEmail;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Notification;
 use Tests\TestCase;
 
@@ -37,12 +38,15 @@ class EmailAuthTest extends TestCase
         $this->assertGuest();
     }
 
-    public function test_staff_cannot_use_public_email_login(): void
+    public function test_staff_signing_in_on_the_public_form_land_in_admin_without_remember_me(): void
     {
         $this->seedReference();
         $staff = $this->staff();
-        $this->post(route('login.email'), ['email' => $staff->email, 'password' => 'Password-123'])->assertSessionHasErrors('email');
-        $this->assertGuest();
+        $this->post(route('login.email'), ['email' => $staff->email, 'password' => 'Password-123', 'remember' => '1'])
+            ->assertRedirect(route('admin.dashboard'))
+            ->assertCookieMissing(Auth::guard('web')->getRecallerName());
+        $this->assertAuthenticatedAs($staff);
+        $this->assertDatabaseHas('audit_logs', ['action' => 'admin.login', 'actor_id' => $staff->id]);
     }
 
     public function test_registering_an_existing_email_does_not_reveal_it(): void

@@ -1,7 +1,7 @@
 <x-layouts.app :title="__('auth.onboarding_title')">
     <div class="animate-fade-up px-4 py-6">
         <form method="POST" action="{{ route('onboarding.store') }}" class="space-y-4 rounded-3xl border surface p-5"
-              x-data="{ role: @js(old('role', ($reason['type'] ?? null) === 'compose_post' ? 'employer' : 'seeker')) }">
+              x-data="{ role: @js(old('role', request('role') === 'employer' || ($reason['type'] ?? null) === 'compose_post' ? 'employer' : 'seeker')) }">
             @csrf
             <div>
                 <h1 class="text-[18px] font-extrabold">{{ __('auth.onboarding_title') }}</h1>

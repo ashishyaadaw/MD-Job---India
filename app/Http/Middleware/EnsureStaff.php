@@ -30,7 +30,7 @@ class EnsureStaff
             $request->session()->invalidate();
             $request->session()->regenerateToken();
 
-            return redirect()->route('admin.login')->withErrors(['email' => __('admin.session_expired')]);
+            return redirect()->route('admin.login')->withErrors(['login' => __('admin.session_expired')]);
         }
         $request->session()->put('admin_last_activity', time());
 

@@ -44,15 +44,32 @@ On XAMPP the bundled MariaDB often listens on **3307**, so set `DB_PORT=3307`.
 
 ### Signing in locally
 
-Sign-in is phone first:
+Seekers, employers and staff all sign in the same two ways: **mobile number + SMS code**, or **mobile number / email + password**.
 
-1. **Mobile number.** A registered number is sent an SMS code straight away. A new number is asked for a **name**, then sent a code. Once the code is verified, a job-seeker account is created and signed in, with no onboarding step. Because this step tells the visitor whether a number is registered, lookups are limited to 6 a minute and 30 an hour per IP.
+**Public sign-in (`/login`)**
+
+1. **Mobile number.** A registered number (seeker, employer *or* staff) is sent a code straight away. A new number is asked for a **name** and **"I want a job" / "I'm hiring"**, then sent a code. A new job seeker is signed in and ready immediately; a new employer goes on to add organisation details (employers always start unverified). Because this step tells the visitor whether a number is registered, lookups are limited to 6 a minute and 30 an hour per IP.
 2. **"Already have an account? Log in"** opens the password form: mobile number *or* email, plus a password. Failures show one generic message. Attempts are rate-limited per account (any spelling of the number counts as the same account) and per IP.
-3. **Account settings:** add, change or remove an email (a new email must be verified by link; an email-only account must keep one), **set a first password**, or **change the password** (needs the current one). Phone accounts are not given a placeholder email.
+3. **Staff** who sign in here are sent to the admin area with staff rules applied: they need an active account with a role, are never "remembered", and the sign-in is audited.
+4. **Account settings:** add, change or remove an email (a new email must be verified by link; an email-only account must keep one), **set a first password**, or **change the password**.
+5. **Forgot your password?** Sign in with a code. For 15 minutes afterwards (once) a new password can be set without the old one, because the code has just proved the phone. After a password sign-in the current password is always required. Email accounts can also use the emailed reset link.
+
+**Admin sign-in (`/admin/login`)**
+
+- **Mobile + code:** the staff member's number gets an SMS code. Every number gets the same "if this is a staff number, a code was sent" answer, and an SMS is only actually sent to active staff with a role, so the form cannot be used to find staff numbers or to send SMS to strangers. Set `ADMIN_PHONE_OTP=false` to allow password sign-in only for staff.
+- **Password:** mobile number or email, plus password. A new password is still required at first sign-in (temporary passwords); after a code sign-in it can be set without the temporary one.
+- Super-admins add a mobile number to any staff member under **Staff**. Changing it clears its verification until the next code sign-in.
+
+**Accounts for testing**
+
+- **Admin:** `php artisan db:seed --class=AdminAccountSeeder` creates or repairs a super-admin from `ADMIN_SEED_PASSWORD` plus `ADMIN_SEED_EMAIL` and/or `ADMIN_SEED_PHONE`. Re-running never resets a changed password and never promotes a seeker or employer account. Or use `php artisan mdjob:create-admin you@example.com --phone=98XXXXXXXX` (either the email or `--phone` is enough).
+- **Seeker and employer:** `php artisan db:seed --class=DemoAccountsSeeder` creates a test seeker and a test employer from `DEMO_ACCOUNT_PASSWORD` plus `DEMO_SEEKER_PHONE` / `DEMO_SEEKER_EMAIL` and `DEMO_EMPLOYER_PHONE` / `DEMO_EMPLOYER_EMAIL`. Never runs in production; the employer is not verified; existing accounts are left alone. Use numbers you own, because codes are sent by SMS when a real SMS driver is set.
+- There is no default administrator or password in the code.
+
+**Delivery in development**
 
 - **Phone OTP.** Set `SMS_DRIVER=dev_outbox`. Codes go to `storage/app/private/dev-sms/outbox.log`; read them with `php artisan sms:outbox`. This driver refuses to work outside `local` and `testing`. There is **no universal or test code**.
 - **Email + password.** With `MAIL_MAILER=log`, the verification and reset links are written to `storage/logs/laravel.log`. Outside local and testing, email sign-in turns itself off unless a real mailer is configured.
-- **Admin.** Go to `/admin/login` and use the account made by `mdjob:create-admin`. There is no default administrator. The command prompts for a password (hidden) or prints a generated one once with `--generate`. A new password is required at first sign-in.
 
 ## Feature map
 

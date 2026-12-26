@@ -48,7 +48,10 @@
                 <p class="muted text-[12.5px]">
                     {{ $user->password ? __('auth.change_password_intro') : __('auth.set_password_intro', ['phone' => $user->maskedPhone() ?: $user->email]) }}
                 </p>
-                @if ($user->password)
+                @if ($user->password && ! $needsCurrentPassword)
+                    <p class="muted text-[12px]">{{ __('auth.otp_reset_hint') }}</p>
+                @endif
+                @if ($needsCurrentPassword)
                     <div>
                         <label for="current_password" class="mb-1 block text-[12.5px] font-semibold">{{ __('auth.current_password') }}</label>
                         <input id="current_password" name="current_password" type="password" autocomplete="current-password" required class="input">

@@ -7,6 +7,7 @@ use App\Services\AccountService;
 use App\Services\Audit;
 use App\Services\AuthMethods;
 use App\Services\CvStorage;
+use App\Support\OtpProof;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -68,6 +69,7 @@ class ProfileController extends Controller
         return view('profile.edit', [
             'user' => $user,
             'skills' => $user->isSeeker() ? $user->skills()->get() : collect(),
+            'needsCurrentPassword' => $user->password !== null && ! OtpProof::isRecent($request),
         ]);
     }
 
@@ -127,8 +129,11 @@ class ProfileController extends Controller
         abort_if($user->isStaff(), 403);
 
         $hadPassword = $user->password !== null;
+        // Shortly after an OTP sign-in the phone has just been proved, so a
+        // forgotten password can be replaced without the old one.
+        $needsCurrent = $hadPassword && ! OtpProof::isRecent($request);
         $request->validateWithBag('password', [
-            'current_password' => $hadPassword ? ['required', 'string', 'current_password:web'] : ['nullable'],
+            'current_password' => $needsCurrent ? ['required', 'string', 'current_password:web'] : ['nullable'],
             'password' => ['required', 'confirmed', Password::defaults()],
         ], [], ['current_password' => __('auth.current_password'), 'password' => __('auth.new_password')]);
 
@@ -136,7 +141,8 @@ class ProfileController extends Controller
             'password' => $request->input('password'),
             'remember_token' => Str::random(60),
         ])->save();
-        Audit::log($hadPassword ? 'account.password_changed' : 'account.password_set', $user, [], $user->id);
+        OtpProof::consume($request);
+        Audit::log($hadPassword ? 'account.password_changed' : 'account.password_set', $user, ['current_password_checked' => $needsCurrent], $user->id);
 
         return redirect()->route('profile.edit')->with('status', $hadPassword ? __('auth.password_changed') : __('auth.password_set'));
     }

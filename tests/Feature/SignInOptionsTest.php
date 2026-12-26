@@ -206,11 +206,21 @@ class SignInOptionsTest extends TestCase
         $this->assertGuest();
     }
 
-    public function test_staff_cannot_use_the_public_password_form_with_a_phone(): void
+    public function test_staff_can_use_the_public_password_form_with_a_phone(): void
     {
         $this->seedReference();
         $staff = $this->staff();
         $staff->forceFill(['phone' => '+919839012345', 'password' => 'Staff-pass-123!'])->save();
+
+        $this->post(route('login.email'), ['login' => '9839012345', 'password' => 'Staff-pass-123!'])->assertRedirect(route('admin.dashboard'));
+        $this->assertAuthenticatedAs($staff);
+    }
+
+    public function test_suspended_staff_cannot_use_the_public_password_form(): void
+    {
+        $this->seedReference();
+        $staff = $this->staff();
+        $staff->forceFill(['phone' => '+919839012345', 'password' => 'Staff-pass-123!', 'status' => 'suspended'])->save();
 
         $this->post(route('login.email'), ['login' => '9839012345', 'password' => 'Staff-pass-123!'])->assertSessionHasErrors('login');
         $this->assertGuest();

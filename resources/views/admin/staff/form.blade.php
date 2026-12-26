@@ -10,11 +10,15 @@
         @if ($member->exists) @method('PUT') @endif
         <x-field label="Name" name="name"><input id="name" name="name" value="{{ old('name', $member->name) }}" required maxlength="120" class="input"></x-field>
         @if ($member->exists)
-            <p>Email: <b>{{ $member->email }}</b></p>
+            <p>Email: <b>{{ $member->email ?? '—' }}</b></p>
+            <x-field label="Mobile number" name="phone" hint="Used for SMS code sign-in. Changing it requires a fresh code sign-in to verify the new number.">
+                <input id="phone" name="phone" type="tel" value="{{ old('phone', $member->phone) }}" maxlength="20" class="input" @if (! $member->email) required @endif>
+            </x-field>
             <x-field label="Status" name="status"><select id="status" name="status" class="input">@foreach (['active', 'suspended'] as $s)<option @selected(old('status', $member->status) === $s)>{{ $s }}</option>@endforeach</select></x-field>
             <label class="flex items-center gap-2"><input type="checkbox" name="reset_password" value="1"> Issue a new temporary password (signs the member out)</label>
         @else
-            <x-field label="Work email" name="email"><input id="email" name="email" type="email" value="{{ old('email') }}" required maxlength="191" class="input"></x-field>
+            <x-field label="Work email" name="email" hint="Email, mobile number, or both."><input id="email" name="email" type="email" value="{{ old('email') }}" maxlength="191" class="input"></x-field>
+            <x-field label="Mobile number" name="phone" hint="Lets the member sign in with an SMS code."><input id="phone" name="phone" type="tel" value="{{ old('phone') }}" maxlength="20" placeholder="+91 98XXXXXXXX" class="input"></x-field>
         @endif
         <fieldset>
             <legend class="muted mb-1.5 text-[12px] font-semibold uppercase">Roles</legend>

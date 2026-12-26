@@ -144,13 +144,16 @@ Route::middleware(['auth', 'onboarded'])->group(function () {
 
 /*
 |--------------------------------------------------------------------------
-| Admin (staff only, separate login, permission-checked per section)
+| Admin (staff only; phone + code or password sign-in; permission-checked per section)
 |--------------------------------------------------------------------------
 */
 Route::prefix('admin')->name('admin.')->group(function () {
     Route::middleware('guest')->group(function () {
         Route::get('/login', [Admin\AuthController::class, 'show'])->name('login');
         Route::post('/login', [Admin\AuthController::class, 'login'])->middleware('throttle:admin-login')->name('login.store');
+        Route::post('/login/otp/send', [Admin\AuthController::class, 'sendOtp'])->middleware(['throttle:admin-login', 'throttle:otp-send'])->name('login.otp.send');
+        Route::get('/login/otp', [Admin\AuthController::class, 'showOtp'])->name('login.otp');
+        Route::post('/login/otp/verify', [Admin\AuthController::class, 'verifyOtp'])->middleware('throttle:otp-verify')->name('login.otp.check');
     });
 
     Route::middleware(['auth', 'staff'])->group(function () {

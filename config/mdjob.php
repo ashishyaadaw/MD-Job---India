@@ -97,10 +97,24 @@ return [
 
     'admin' => [
         'idle_timeout_minutes' => (int) env('ADMIN_IDLE_TIMEOUT', 30),
+        // Staff may sign in with mobile number + SMS code (needs a working SMS driver).
+        // Set ADMIN_PHONE_OTP=false to allow password sign-in only for staff.
+        'phone_otp' => (bool) env('ADMIN_PHONE_OTP', true),
         // Used only by AdminAccountSeeder. Keep the real values in .env, never in code.
         'seed_email' => env('ADMIN_SEED_EMAIL'),
+        'seed_phone' => env('ADMIN_SEED_PHONE'),
         'seed_password' => env('ADMIN_SEED_PASSWORD'),
         'seed_name' => env('ADMIN_SEED_NAME', 'Administrator'),
+    ],
+
+    // Local test sign-ins (DemoAccountsSeeder). Never seeded in production;
+    // skipped unless a password and at least one phone/email are set in .env.
+    'demo_accounts' => [
+        'password' => env('DEMO_ACCOUNT_PASSWORD'),
+        'seeker_phone' => env('DEMO_SEEKER_PHONE'),
+        'seeker_email' => env('DEMO_SEEKER_EMAIL'),
+        'employer_phone' => env('DEMO_EMPLOYER_PHONE'),
+        'employer_email' => env('DEMO_EMPLOYER_EMAIL'),
     ],
 
     // Shows the "sample data" banner and labels while synthetic seed records are published.

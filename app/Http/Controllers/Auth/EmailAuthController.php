@@ -53,14 +53,18 @@ class EmailAuthController extends Controller
             $valid = false;
         }
 
-        if (! $valid || $user->isStaff()) {
+        if (! $valid) {
             throw ValidationException::withMessages([$field => __('auth.failed')]);
+        }
+        if ($user->isStaff()) {
+            // Staff may sign in here too; staff rules (roles, no remember-me, audit) apply.
+            return $this->completeLogin($request, $user, false, 'password', $field);
         }
         if (! $user->isActive()) {
             throw ValidationException::withMessages([$field => __('auth.suspended')]);
         }
 
-        return $this->completeLogin($request, $user, $request->boolean('remember'));
+        return $this->completeLogin($request, $user, $request->boolean('remember'), 'password', $field);
     }
 
     private static function dummyHash(): string
